@@ -1,0 +1,2485 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- ═══════════════════ PRIMARY SEO ═══════════════════ -->
+    <title>Loga FM Radio — Premium Global FM Streaming | loganathan.site</title>
+    <meta name="description" content="Loga FM Radio is a premium global FM radio streaming platform. Listen to Tamil, Telugu, Hindi, Malayalam FM stations live — 24/7, free, with a beautiful macOS-inspired interface.">
+    <meta name="keywords" content="Loga FM, FM Radio, Tamil FM, Telugu FM, Hindi FM, Malayalam FM, Live Radio, Online Radio Streaming, loganathan.site, Free Radio">
+    <meta name="author" content="Loganathan.site">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="canonical" href="https://fm.loganathan.site/">
+
+    <!-- ═══════════════════ FAVICON ═══════════════════ -->
+    <link rel="icon" type="image/png" href="./logo.png">
+    <link rel="apple-touch-icon" href="./logo.png">
+    <link rel="shortcut icon" type="image/png" href="./logo.png">
+
+    <!-- ═══════════════════ OPEN GRAPH (Facebook / WhatsApp / LinkedIn) ═══════════════════ -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fm.loganathan.site/">
+    <meta property="og:title" content="Loga FM Radio — Premium Global FM Streaming">
+    <meta property="og:description" content="Listen to Tamil, Telugu, Hindi & Malayalam FM stations live — free, 24/7, with a beautiful macOS-inspired interface.">
+    <meta property="og:image" content="https://fm.loganathan.site/public/logo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Loga FM Radio">
+    <meta property="og:locale" content="en_US">
+
+    <!-- ═══════════════════ TWITTER CARD ═══════════════════ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://fm.loganathan.site/">
+    <meta name="twitter:title" content="Loga FM Radio — Premium Global FM Streaming">
+    <meta name="twitter:description" content="Listen to Tamil, Telugu, Hindi & Malayalam FM stations live — free, 24/7.">
+    <meta name="twitter:image" content="https://fm.loganathan.site/public/logo.png">
+    <meta name="twitter:creator" content="@loganathan_site">
+
+    <!-- ═══════════════════ STRUCTURED DATA (JSON-LD) ═══════════════════ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Loga FM Radio",
+        "url": "https://fm.loganathan.site/",
+        "description": "Premium global FM radio streaming platform with Tamil, Telugu, Hindi and Malayalam stations.",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "author": {
+            "@type": "Person",
+            "name": "Loganathan",
+            "url": "https://loganathan.site"
+        },
+        "image": "https://fm.loganathan.site/public/logo.png"
+    }
+    </script>
+
+    <!-- ═══════════════════ GOOGLE FONTS ═══════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        apple: {
+                            glass: "rgba(30, 30, 30, 0.65)",
+                            border: "rgba(255, 255, 255, 0.1)",
+                            bg: "#000000",
+                        },
+                        neon: { green: "#1ed760" }
+                    },
+                    backgroundImage: {
+                        'sonoma': 'radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.3) 0%, transparent 40%), radial-gradient(circle at 0% 100%, rgba(139, 92, 246, 0.25) 0%, transparent 40%), radial-gradient(circle at 50% 50%, #0a0a0a 0%, #000000 100%)',
+                    },
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Segoe UI"', 'Roboto', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 2s infinite linear',
+                    },
+                    keyframes: {
+                        shimmer: {
+                            '0%': { transform: 'translateX(-100%)' },
+                            '100%': { transform: 'translateX(100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #000; color: #fff; overflow: hidden; }
+        .bg-sonoma { background-image: radial-gradient(circle at 80% -20%, #4f46e540 0%, transparent 50%), radial-gradient(circle at 0% 100%, #7c3aed40 0%, transparent 50%); background-color: #0a0a0a; }
+        .glass-sidebar { background: rgba(25, 25, 25, 0.4); backdrop-filter: saturate(180%) blur(40px); -webkit-backdrop-filter: saturate(180%) blur(40px); }
+        .glass-panel { background: rgba(35, 35, 35, 0.6); backdrop-filter: saturate(180%) blur(50px); -webkit-backdrop-filter: saturate(180%) blur(50px); border: 1px solid rgba(255,255,255,0.08); }
+        .mac-shadow { box-shadow: 0 20px 40px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.1) inset; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.3); }
+        .album-card { transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+        .album-card:hover { transform: scale(1.04); box-shadow: 0 15px 30px rgba(0,0,0,0.4); }
+        .nav-item { transition: all 0.2s ease; }
+        .nav-item:hover, .nav-item.active { background: rgba(255,255,255,0.1); border-radius: 6px; }
+        .nav-item.active { font-weight: 600; color: #fff; }
+        .nav-item.active svg { color: #1ed760; }
+        .play-overlay { opacity: 0; transition: all 0.3s ease; }
+        .album-card:hover .play-overlay { opacity: 1; }
+        @keyframes eq { 0% { height: 3px; } 50% { height: 12px; } 100% { height: 3px; } }
+        .eq-bar { animation: eq 0.8s infinite ease-in-out; transform-origin: bottom; width: 3px; background-color: #fff; border-radius: 2px; }
+        .eq-bar:nth-child(2) { animation-delay: 0.2s; } .eq-bar:nth-child(3) { animation-delay: 0.4s; }
+        input[type=range] { -webkit-appearance: none; background: transparent; }
+        input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 12px; width: 12px; border-radius: 50%; background: #fff; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.3); }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: rgba(255,255,255,0.2); border-radius: 2px; }
+        
+        /* macOS Dropdown system styles */
+        .menu-dropdown {
+            background: rgba(26, 26, 26, 0.82);
+            backdrop-filter: blur(40px) saturate(200%);
+            -webkit-backdrop-filter: blur(40px) saturate(200%);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.7), 0 2px 8px rgba(0,0,0,0.4);
+            border-radius: 6px;
+            padding: 3px 0;
+            opacity: 0;
+            transform: scale(0.96) translateY(-2px);
+            transform-origin: top left;
+            transition: transform 0.10s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.10s ease;
+            pointer-events: none;
+            min-width: 180px;
+        }
+        .menu-dropdown.show {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            pointer-events: auto;
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 3px 10px 3px 12px;
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 12px;
+            line-height: 1.4;
+            cursor: default;
+            user-select: none;
+            border-radius: 4px;
+            margin: 0px 4px;
+            font-weight: 400;
+            letter-spacing: 0.1px;
+        }
+        .menu-item:hover {
+            background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+            color: #fff;
+        }
+        .menu-item:hover .menu-shortcut {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .menu-shortcut {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.30);
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+            letter-spacing: 0.3px;
+            margin-left: 16px;
+            white-space: nowrap;
+        }
+        .menu-separator {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.07);
+            margin: 3px 0;
+        }
+        .menu-item-disabled {
+            color: rgba(255, 255, 255, 0.3) !important;
+        }
+        .menu-item-disabled:hover {
+            background: transparent !important;
+        }
+        .menu-item-disabled:hover .menu-shortcut {
+            color: rgba(255, 255, 255, 0.3) !important;
+        }
+        .menu-trigger {
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 12px;
+            transition: background-color 0.12s;
+            color: rgba(255,255,255,0.85);
+        }
+        .menu-trigger:hover {
+            background-color: rgba(255, 255, 255, 0.10);
+            color: rgba(255,255,255,1);
+        }
+        .menu-trigger.active {
+            background-color: rgba(56, 189, 248, 0.22);
+            color: #fff;
+        }
+
+        /* ===== macOS Window / Modal Styles ===== */
+        .macos-window {
+            background: rgba(30, 30, 32, 0.92);
+            backdrop-filter: blur(50px) saturate(200%);
+            -webkit-backdrop-filter: blur(50px) saturate(200%);
+            border: 1px solid rgba(255,255,255,0.13);
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.05) inset;
+            opacity: 0;
+            transform: translate(-50%, calc(-50% + 8px)) scale(0.96);
+            pointer-events: none;
+            transition: opacity 0.18s ease, transform 0.18s cubic-bezier(0.2,0.8,0.2,1);
+            max-height: calc(100vh - 60px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .macos-window.open {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+            pointer-events: auto;
+        }
+        .macos-window-body {
+            overflow-y: auto;
+            flex: 1;
+        }
+        .macos-window-body::-webkit-scrollbar { width: 5px; }
+        .macos-window-body::-webkit-scrollbar-track { background: transparent; }
+        .macos-window-body::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 4px; }
+        .macos-sheet {
+            background: rgba(30, 30, 32, 0.88);
+            backdrop-filter: blur(50px) saturate(200%);
+            -webkit-backdrop-filter: blur(50px) saturate(200%);
+            border-left: 1px solid rgba(255,255,255,0.10);
+            box-shadow: -20px 0 60px rgba(0,0,0,0.5);
+        }
+        .macos-titlebar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 14px 8px;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
+            background: rgba(255,255,255,0.03);
+            border-radius: 12px 12px 0 0;
+            flex-shrink: 0;
+        }
+        .macos-titlebar-text {
+            font-size: 12px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.6);
+            letter-spacing: 0.2px;
+        }
+        .traffic-light {
+            width: 11px;
+            height: 11px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.15s, filter 0.15s;
+        }
+        .traffic-light:hover { filter: brightness(1.15); }
+        .macos-input {
+            width: 100%;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 6px;
+            padding: 6px 10px;
+            color: #fff;
+            font-size: 12px;
+            outline: none;
+            transition: border-color 0.15s, box-shadow 0.15s;
+            font-family: inherit;
+        }
+        .macos-input:focus {
+            border-color: rgba(56,189,248,0.6);
+            box-shadow: 0 0 0 2px rgba(56,189,248,0.15);
+        }
+        .macos-input option { background: #222; color: #fff; }
+        .macos-label {
+            font-size: 11px;
+            color: rgba(255,255,255,0.45);
+            margin-bottom: 4px;
+            display: block;
+        }
+        .macos-field-group { display: flex; flex-direction: column; gap: 2px; }
+        .macos-btn-primary {
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            color: #fff;
+            border: none;
+            border-radius: 7px;
+            padding: 6px 16px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.15s, transform 0.12s;
+            font-family: inherit;
+        }
+        .macos-btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
+        .macos-btn-secondary {
+            background: rgba(255,255,255,0.08);
+            color: rgba(255,255,255,0.7);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 7px;
+            padding: 6px 16px;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.15s;
+            font-family: inherit;
+        }
+        .macos-btn-secondary:hover { background: rgba(255,255,255,0.14); }
+        .macos-btn-danger {
+            background: linear-gradient(135deg, #f87171, #dc2626);
+            color: #fff;
+            border: none;
+            border-radius: 7px;
+            padding: 6px 16px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.15s;
+            font-family: inherit;
+        }
+        .macos-btn-danger:hover { opacity: 0.88; }
+        .macos-toggle { position: relative; display: inline-block; width: 34px; height: 18px; }
+        .macos-toggle input { opacity: 0; width: 0; height: 0; }
+        .macos-toggle-slider {
+            position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255,255,255,0.15); border-radius: 20px; transition: 0.2s;
+        }
+        .macos-toggle-slider:before {
+            position: absolute; content: ""; height: 13px; width: 13px;
+            left: 3px; bottom: 2.5px; background: white; border-radius: 50%; transition: 0.2s;
+        }
+        .macos-toggle input:checked + .macos-toggle-slider { background: #38bdf8; }
+        .macos-toggle input:checked + .macos-toggle-slider:before { transform: translateX(15px); }
+        .macos-setting-row { display: flex; align-items: center; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .settings-tab {
+            width: 100%; text-align: left; padding: 5px 8px; border-radius: 5px;
+            font-size: 11px; color: rgba(255,255,255,0.55); background: none; border: none;
+            cursor: pointer; font-family: inherit; transition: background 0.12s, color 0.12s;
+        }
+        .settings-tab:hover { background: rgba(255,255,255,0.07); color: rgba(255,255,255,0.85); }
+        .settings-tab.active { background: rgba(56,189,248,0.18); color: rgba(56,189,248,1); font-weight: 600; }
+        .settings-panel { display: block; }
+        .settings-panel.hidden { display: none; }
+        .macos-kbd {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 4px;
+            padding: 1px 5px;
+            font-size: 11px;
+            color: rgba(255,255,255,0.5);
+            font-family: -apple-system, BlinkMacSystemFont, monospace;
+        }
+        .macos-search-bar {
+            background: rgba(30,30,32,0.90);
+            backdrop-filter: blur(50px) saturate(200%);
+            -webkit-backdrop-filter: blur(50px) saturate(200%);
+            border: 1px solid rgba(255,255,255,0.14);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+        }
+        .spotlight-result-item {
+            display: flex; align-items: center; gap-10px; padding: 8px 12px;
+            cursor: pointer; transition: background 0.1s;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .spotlight-result-item:hover { background: rgba(56,189,248,0.12); }
+        .spotlight-result-item:last-child { border-bottom: none; }
+
+        /* ===== LIGHT THEME ===== */
+        body.theme-light { background-color: #f4f4f7; color: #1c1c1e; }
+        body.theme-light.bg-sonoma {
+            background-image: 
+                radial-gradient(circle at 80% 0%, #ffcbd5 0%, transparent 45%),
+                radial-gradient(circle at 15% 75%, #ffedd5 0%, transparent 50%),
+                radial-gradient(circle at 85% 85%, #e0e7ff 0%, transparent 50%),
+                radial-gradient(circle at 35% 20%, #fed7aa 0%, transparent 45%);
+            background-color: #f4f4f7;
+        }
+        body.theme-light .glass-sidebar { background: rgba(255,255,255,0.6); backdrop-filter: saturate(200%) blur(40px); -webkit-backdrop-filter: saturate(200%) blur(40px); border-right: 1px solid rgba(0,0,0,0.08); }
+        body.theme-light .glass-panel { background: rgba(255,255,255,0.65); backdrop-filter: saturate(200%) blur(50px); -webkit-backdrop-filter: saturate(200%) blur(50px); border: 1px solid rgba(0,0,0,0.08); }
+        body.theme-light .mac-shadow { box-shadow: 0 10px 30px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.05) inset; }
+        body.theme-light ::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); }
+        body.theme-light ::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25); }
+        /* nav */
+        body.theme-light .nav-item { color: rgba(0,0,0,0.65); }
+        body.theme-light .nav-item:hover, body.theme-light .nav-item.active { background: rgba(0,0,0,0.07); color: #1a1a2e; }
+        body.theme-light .nav-item.active { font-weight: 600; color: #1a1a2e; }
+        /* top bar */
+        body.theme-light .menu-trigger { color: rgba(0,0,0,0.8); }
+        body.theme-light .menu-trigger:hover { background-color: rgba(0,0,0,0.07); color: #000; }
+        body.theme-light .menu-trigger.active { background-color: rgba(56,189,248,0.18); color: #0284c7; }
+        /* dropdowns */
+        body.theme-light .menu-dropdown { background: rgba(245,245,250,0.96); border-color: rgba(0,0,0,0.1); box-shadow: 0 8px 32px rgba(0,0,0,0.15), 0 2px 8px rgba(0,0,0,0.08); }
+        body.theme-light .menu-item { color: rgba(0,0,0,0.82); }
+        body.theme-light .menu-item:hover { background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); color: #fff; }
+        body.theme-light .menu-separator { background: rgba(0,0,0,0.08); }
+        body.theme-light .menu-shortcut { color: rgba(0,0,0,0.3); }
+        /* modals */
+        body.theme-light .macos-window { background: rgba(248,248,252,0.96); border-color: rgba(0,0,0,0.1); box-shadow: 0 20px 60px rgba(0,0,0,0.18); }
+        body.theme-light .macos-titlebar { background: rgba(0,0,0,0.02); border-bottom-color: rgba(0,0,0,0.07); }
+        body.theme-light .macos-titlebar-text { color: rgba(0,0,0,0.45); }
+        body.theme-light .macos-window-body::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); }
+        body.theme-light .macos-input { background: rgba(0,0,0,0.05); border-color: rgba(0,0,0,0.12); color: #1a1a2e; }
+        body.theme-light .macos-input:focus { border-color: rgba(56,189,248,0.6); }
+        body.theme-light .macos-input option { background: #f5f5fa; color: #1a1a2e; }
+        body.theme-light .macos-label { color: rgba(0,0,0,0.4); }
+        body.theme-light .macos-btn-secondary { background: rgba(0,0,0,0.07); color: rgba(0,0,0,0.7); border-color: rgba(0,0,0,0.12); }
+        body.theme-light .macos-btn-secondary:hover { background: rgba(0,0,0,0.12); }
+        body.theme-light .macos-setting-row { border-bottom-color: rgba(0,0,0,0.06); }
+        body.theme-light .settings-tab { color: rgba(0,0,0,0.5); }
+        body.theme-light .settings-tab:hover { background: rgba(0,0,0,0.06); color: rgba(0,0,0,0.8); }
+        body.theme-light .settings-tab.active { background: rgba(56,189,248,0.15); color: #0284c7; }
+        body.theme-light .macos-sheet { background: rgba(248,248,252,0.95); border-left-color: rgba(0,0,0,0.1); }
+        body.theme-light .macos-kbd { background: rgba(0,0,0,0.06); border-color: rgba(0,0,0,0.12); color: rgba(0,0,0,0.5); }
+        body.theme-light .macos-toggle-slider { background: rgba(0,0,0,0.15); }
+        body.theme-light .macos-search-bar { background: rgba(248,248,252,0.96); border-color: rgba(0,0,0,0.12); }
+        body.theme-light .spotlight-result-item { border-bottom-color: rgba(0,0,0,0.06); }
+        /* text helpers */
+        body.theme-light .text-white { color: #1a1a2e !important; }
+        body.theme-light .text-white\/90 { color: rgba(26,26,46,0.9) !important; }
+        body.theme-light .text-white\/80 { color: rgba(26,26,46,0.8) !important; }
+        body.theme-light .text-white\/70 { color: rgba(26,26,46,0.7) !important; }
+        body.theme-light .text-white\/55 { color: rgba(26,26,46,0.55) !important; }
+        body.theme-light .text-white\/50 { color: rgba(26,26,46,0.5) !important; }
+        body.theme-light .text-white\/40 { color: rgba(26,26,46,0.4) !important; }
+        body.theme-light .text-white\/30 { color: rgba(26,26,46,0.3) !important; }
+        body.theme-light .border-white\/5 { border-color: rgba(0,0,0,0.06) !important; }
+        body.theme-light .border-white\/\[0\.06\] { border-color: rgba(0,0,0,0.07) !important; }
+        body.theme-light #toast { background: rgba(248,248,252,0.96) !important; color: #1a1a2e !important; border: 1px solid rgba(0,0,0,0.1); }
+        body.theme-light input::placeholder { color: rgba(0,0,0,0.3) !important; }
+        body.theme-light input[type=text], body.theme-light input[type=url] { color: #1a1a2e; }
+        body.theme-light input[type=range]::-webkit-slider-runnable-track { background: rgba(0,0,0,0.15); }
+        body.theme-light input[type=range]::-webkit-slider-thumb { background: #0284c7; }
+        body.theme-light .album-card:hover { box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+        body.theme-light .bg-black\/40 { background: rgba(0,0,0,0.04) !important; }
+        body.theme-light .border-white\/10 { border-color: rgba(0,0,0,0.08) !important; }
+        /* transition for smooth theme switch */
+        body { transition: background-color 0.3s ease, color 0.3s ease; }
+        .glass-panel, .glass-sidebar, .macos-window, .macos-titlebar, .menu-dropdown, .mac-shadow { transition: background 0.3s ease, box-shadow 0.3s ease; }
+    </style>
+</head>
+<body class="bg-sonoma h-screen w-screen flex flex-col font-sans select-none relative overflow-hidden">
+
+    <!-- Top Menu Bar (macOS style) -->
+    <div class="h-8 md:h-7 w-full glass-panel border-b border-white/5 flex items-center justify-between px-3 md:px-4 text-[13px] text-white/90 z-50 absolute top-0 left-0 right-0">
+        <div class="flex items-center gap-1 md:gap-2 font-medium">
+            <button class="md:hidden text-white/90 hover:bg-white/10 p-1 rounded focus:outline-none" onclick="toggleSidebar(true)">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <div class="relative flex items-center mr-1 md:mr-2">
+                <img src="./logo.png" alt="Loga FM Radio Logo" class="w-4 h-4 object-contain drop-shadow-md mr-1">
+                <span class="font-bold hidden sm:inline">Loga FM Radio</span>
+            </div>
+            
+            <!-- Mobile Unified Options Menu -->
+            <div class="relative md:hidden">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none focus:outline-none" 
+                        onclick="toggleMenu('mobile-options-menu', event)" onmouseenter="hoverMenu('mobile-options-menu')">Options</button>
+                <div id="mobile-options-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-52 z-50">
+                    <div class="menu-item" onclick="openModal('settingsWindow')">Settings</div>
+                    <div class="menu-item" onclick="toggleTheme()">Toggle Theme</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('newStationModal')">Add Station</div>
+                    <div class="menu-item" onclick="openModal('importPlaylistModal')">Import Playlist</div>
+                    <div class="menu-item" onclick="exportPlaylist()">Export Playlist</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('aboutModal')">About Loga FM</div>
+                    <div class="menu-item" onclick="openModal('contactSupportModal')">Contact Support</div>
+                    <div class="menu-item" onclick="openModal('bugReportModal')">Report a Bug</div>
+                    <div class="menu-item" onclick="openModal('updatesModal')">Check for Updates</div>
+                </div>
+            </div>
+
+            <!-- File Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden sm:block focus:outline-none" 
+                        onclick="toggleMenu('file-menu', event)" onmouseenter="hoverMenu('file-menu')">File</button>
+                <div id="file-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-64 z-50">
+                    <div class="menu-item" onclick="openModal('newStationModal')">New Station <span class="menu-shortcut">⌘N</span></div>
+                    <div class="menu-item" onclick="openModal('streamUrlModal')">Open Stream URL <span class="menu-shortcut">⌘O</span></div>
+                    <div class="menu-item" onclick="showToast('Added to Favorites ❤️')">Add to Favorites <span class="menu-shortcut">⌘D</span></div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('importPlaylistModal')">Import Playlist</div>
+                    <div class="menu-item" onclick="exportPlaylist()">Export Playlist</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('recentlyPlayedPanel')">Recently Played</div>
+                    <div class="menu-item" onclick="openModal('settingsWindow')">Settings</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="closeFullscreen()">Exit Fullscreen</div>
+                    <div class="menu-item" onclick="openModal('quitDialog')">Quit Loga FM Radio <span class="menu-shortcut">⌘Q</span></div>
+                </div>
+            </div>
+
+            <!-- Edit Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden sm:block focus:outline-none" 
+                        onclick="toggleMenu('edit-menu', event)" onmouseenter="hoverMenu('edit-menu')">Edit</button>
+                <div id="edit-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-52 z-50">
+                    <div class="menu-item menu-item-disabled">Undo <span class="menu-shortcut">⌘Z</span></div>
+                    <div class="menu-item menu-item-disabled">Redo <span class="menu-shortcut">⇧⌘Z</span></div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item menu-item-disabled">Cut <span class="menu-shortcut">⌘X</span></div>
+                    <div class="menu-item menu-item-disabled">Copy <span class="menu-shortcut">⌘C</span></div>
+                    <div class="menu-item menu-item-disabled">Paste <span class="menu-shortcut">⌘V</span></div>
+                    <div class="menu-item menu-item-disabled">Select All <span class="menu-shortcut">⌘A</span></div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openSpotlight()">Search Radio <span class="menu-shortcut">⌘F</span></div>
+                    <div class="menu-item" onclick="openFindStation()">Find Station</div>
+                </div>
+            </div>
+
+            <!-- View Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden sm:block focus:outline-none" 
+                        onclick="toggleMenu('view-menu', event)" onmouseenter="hoverMenu('view-menu')">View</button>
+                <div id="view-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-56 z-50">
+                    <div class="menu-item" onclick="openFullscreen()">Full Screen Player <span class="menu-shortcut">⌃⌘F</span></div>
+                    <div class="menu-item" onclick="showToast('Mini Player Mode')">Mini Player</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="setTheme('light')">☀️ Light Theme</div>
+                    <div class="menu-item" onclick="setTheme('dark')">🌙 Dark Theme</div>
+                    <div class="menu-item" onclick="setTheme('auto')">💻 System Theme</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="toggleSidebar(true)">Show Sidebar</div>
+                    <div class="menu-item" onclick="toggleSidebar(false)">Hide Sidebar</div>
+                    <div class="menu-item" onclick="showToast('Lyrics mode toggled')">Toggle Lyrics Style View</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="showToast('Zoomed In')">Zoom In <span class="menu-shortcut">⌘+</span></div>
+                    <div class="menu-item" onclick="showToast('Zoomed Out')">Zoom Out <span class="menu-shortcut">⌘-</span></div>
+                    <div class="menu-item" onclick="showToast('Layout Reset')">Reset Layout</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('settingsWindow')">Developer Mode</div>
+                </div>
+            </div>
+
+            <!-- Playback Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden md:block focus:outline-none" 
+                        onclick="toggleMenu('playback-menu', event)" onmouseenter="hoverMenu('playback-menu')">Playback</button>
+                <div id="playback-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-60 z-50">
+                    <div class="menu-item" onclick="togglePlay()">Play/Pause <span class="menu-shortcut">Space</span></div>
+                    <div class="menu-item" onclick="showToast('Skipping forward')">Next Station <span class="menu-shortcut">⌘→</span></div>
+                    <div class="menu-item" onclick="showToast('Skipping backward')">Previous Station <span class="menu-shortcut">⌘←</span></div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="showToast('Shuffling station list')">Shuffle Radios</div>
+                    <div class="menu-item" onclick="showToast('Repeat toggled')">Repeat Current</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="adjustVolume(0.1)">Volume Up <span class="menu-shortcut">⌥⌘↑</span></div>
+                    <div class="menu-item" onclick="adjustVolume(-0.1)">Volume Down <span class="menu-shortcut">⌥⌘↓</span></div>
+                    <div class="menu-item" onclick="toggleMute()">Mute Audio <span class="menu-shortcut">⌥⌘M</span></div>
+                    <div class="menu-separator"></div>
+                    <div class="relative group/sub">
+                        <div class="menu-item justify-between">
+                            <span>Audio Quality</span>
+                            <span>▶</span>
+                        </div>
+                        <div class="absolute left-full top-0 ml-1 w-32 menu-dropdown hidden group-hover/sub:block show">
+                            <div class="menu-item" onclick="showToast('Quality: Low')">Low</div>
+                            <div class="menu-item" onclick="showToast('Quality: Medium')">Medium</div>
+                            <div class="menu-item" onclick="showToast('Quality: HD')">HD</div>
+                            <div class="menu-item font-semibold text-neon-green" onclick="showToast('Quality: FLAC')">FLAC</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Window Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden md:block focus:outline-none" 
+                        onclick="toggleMenu('window-menu', event)" onmouseenter="hoverMenu('window-menu')">Window</button>
+                <div id="window-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-56 z-50">
+                    <div class="menu-item" onclick="showToast('Window minimized')">Minimize <span class="menu-shortcut">⌘M</span></div>
+                    <div class="menu-item" onclick="showToast('Window maximized')">Maximize</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="showToast('Floating player enabled')">Floating Player</div>
+                    <div class="menu-item" onclick="showToast('Equalizer opened')">Open Equalizer</div>
+                    <div class="menu-item" onclick="showToast('Visualizer opened')">Open Visualizer</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="showToast('Brought all windows to front')">Bring All to Front</div>
+                </div>
+            </div>
+
+            <!-- Help Menu -->
+            <div class="relative">
+                <button class="menu-trigger text-white/90 hover:bg-white/10 px-2 py-0.5 rounded cursor-default select-none hidden md:block focus:outline-none" 
+                        onclick="toggleMenu('help-menu', event)" onmouseenter="hoverMenu('help-menu')">Help</button>
+                <div id="help-menu" class="menu-dropdown absolute top-full left-0 mt-1 w-64 z-50">
+                    <div class="menu-item" onclick="openModal('aboutModal')">About Loga FM Radio</div>
+                    <div class="menu-item" onclick="openModal('shortcutsModal')">Keyboard Shortcuts</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('streamingHelpModal')">Streaming Help</div>
+                    <div class="menu-item" onclick="openModal('contactModal')">Contact Support</div>
+                    <div class="menu-item" onclick="openModal('reportBugModal')">Report Bug</div>
+                    <div class="menu-separator"></div>
+                    <div class="menu-item" onclick="openModal('updatesModal')">Check for Updates</div>
+                    <div class="menu-item" onclick="window.open('https://loganathan.site', '_blank')">Website</div>
+                    <div class="menu-item" onclick="openModal('discordModal')">Community Discord</div>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-4 text-white/80">
+            <span id="topBarPlaying" class="text-neon-green hidden items-center gap-2 text-xs font-medium">
+                <svg class="w-3 h-3 animate-pulse" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                <span id="topBarPlayingText" class="max-w-[150px] truncate">Playing...</span>
+            </span>
+            <svg class="w-4 h-4 hidden sm:block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            <svg class="w-4 h-4 hidden sm:block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2" ry="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg>
+            <span id="clock" class="font-medium"></span>
+        </div>
+    </div>
+
+    <!-- Main Application Area -->
+    <div class="flex flex-1 pt-8 md:pt-7 h-full w-full overflow-hidden relative z-10">
+        <!-- Sidebar Backdrop (Mobile) -->
+        <div id="sidebarBackdrop" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 hidden transition-opacity duration-300 opacity-0" onclick="toggleSidebar(false)"></div>
+
+        <!-- Sidebar -->
+        <div id="appSidebar" class="glass-sidebar h-full border-r border-white/5 flex flex-col pt-4 pb-20 shrink-0 transition-transform duration-300 z-50 fixed md:relative w-[240px] md:w-[200px] -translate-x-full md:translate-x-0">
+            <!-- Search -->
+            <div class="px-3 mb-3">
+                <div class="bg-black/40 border border-white/10 rounded-md px-2 py-1 flex items-center gap-2 focus-within:border-white/30 transition-colors shadow-inner">
+                    <svg class="w-3 h-3 text-white/50" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="text" id="searchInput" placeholder="Search" class="bg-transparent border-none outline-none text-[12px] text-white placeholder-white/40 w-full">
+                </div>
+            </div>
+
+            <div class="px-2 text-[10px] font-semibold text-white/40 mb-1 ml-2">Loga FM Radio</div>
+            <div class="flex flex-col px-2 gap-0 mb-4 text-[12px] text-white/80">
+                <div class="nav-item flex items-center gap-2 px-2 py-1.5 cursor-pointer" onclick="setActiveLanguage('All')">
+                    <svg class="w-3.5 h-3.5 text-white/50" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    Home
+                </div>
+                <div class="nav-item active flex items-center gap-2 px-2 py-1.5 cursor-pointer">
+                    <svg class="w-3.5 h-3.5 text-white/50" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M4.93 19.07a10 10 0 0 1 0-14.14"/><path d="M7.76 16.24a6 6 0 0 1 0-8.49"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                    Radio
+                </div>
+                <div id="navFavorites" class="nav-item flex items-center justify-between px-2 py-1.5 cursor-pointer" onclick="setActiveLanguage('Favorites')">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-3.5 h-3.5 text-rose-400" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        Favorites
+                    </div>
+                    <span id="favCount" class="text-[10px] bg-rose-500/30 text-rose-300 px-1.5 py-0.5 rounded-full font-semibold hidden">0</span>
+                </div>
+                <div class="nav-item flex items-center gap-2 px-2 py-1.5 cursor-pointer" onclick="openModal('contactSupportModal')">
+                    <svg class="w-3.5 h-3.5 text-sky-400" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    Contact Support
+                </div>
+            </div>
+
+            <div class="px-2 text-[10px] font-semibold text-white/40 mb-1 ml-2 mt-1">Languages</div>
+            <div id="languageList" class="flex flex-col px-2 gap-0 text-[12px] text-white/80 overflow-y-auto">
+                <!-- Langs injected -->
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="flex-1 h-full overflow-y-auto pb-24">
+            <div class="p-4 md:p-6 max-w-6xl mx-auto">
+                <div class="flex items-end justify-between mb-4">
+                    <h1 id="sectionTitle" class="text-[20px] font-bold text-white tracking-tight">Tamil</h1>
+                </div>
+                <div id="contentArea" class="w-full transition-opacity duration-300">
+                    <div id="radioGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 md:gap-4">
+                        <!-- Cards -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Apple Music Style Bottom Player -->
+    <div id="player" class="absolute bottom-3 left-1/2 -translate-x-1/2 w-[96%] md:w-[95%] max-w-4xl glass-panel mac-shadow rounded-[16px] md:rounded-[12px] h-[64px] md:h-[60px] px-3 md:px-4 flex items-center justify-between z-40 transform translate-y-32 transition-transform duration-500">
+        <audio id="audioEl" src=""></audio>
+        
+        <!-- Left: Track Info -->
+        <div class="flex items-center gap-2 md:gap-3 flex-1 md:w-1/3 min-w-0">
+            <div class="w-10 h-10 md:w-12 md:h-12 rounded-lg bg-white/10 border border-white/5 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
+                <img src="./logo.png" class="w-full h-full object-cover" alt="Cover">
+            </div>
+            <div class="flex flex-col overflow-hidden min-w-0">
+                <h4 id="playerTitle" class="text-[13px] font-semibold text-white truncate">Select a Station</h4>
+                <p id="playerSubtitle" class="text-[11px] text-white/50 truncate">Loga FM Radio</p>
+            </div>
+        </div>
+
+        <!-- Center: Controls -->
+        <div class="flex flex-col items-center justify-center md:w-1/3 gap-1 shrink-0 ml-2 md:ml-0">
+            <div class="flex items-center gap-3 md:gap-4">
+                <button class="hidden md:block text-white/50 hover:text-white transition-colors"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 20L9 12l10-8v16zM5 19h2V5H5v14z"/></svg></button>
+                <button id="playPauseBtn" class="w-10 h-10 md:w-8 md:h-8 flex items-center justify-center rounded-full bg-white text-black hover:scale-105 transition-transform shadow-md" onclick="togglePlay()">
+                    <svg id="playIcon" class="w-5 h-5 md:w-4 md:h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg id="pauseIcon" class="w-5 h-5 md:w-4 md:h-4 fill-current hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                </button>
+                <button class="hidden md:block text-white/50 hover:text-white transition-colors"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M5 4l10 8-10 8V4zm14 15h-2V5h2v14z"/></svg></button>
+            </div>
+            <!-- Progress Bar -->
+            <div class="hidden md:flex items-center gap-2 w-full max-w-[200px]">
+                <span class="text-[10px] text-white/40">LIVE</span>
+                <div class="flex-1 h-1 bg-white/20 rounded-full overflow-hidden">
+                    <div class="w-full h-full bg-white/40"></div>
+                </div>
+                <div id="equalizer" class="flex items-end gap-[2px] h-3 w-4 hidden ml-1">
+                    <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Volume & Fullscreen -->
+        <div class="flex items-center justify-end gap-3 md:w-1/3">
+            <div class="hidden md:flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 text-white/50" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1" class="w-20">
+            </div>
+            <button onclick="openFullscreen()" class="ml-1 w-9 h-9 md:w-7 md:h-7 rounded-md hover:bg-white/10 flex items-center justify-center transition-colors text-white/60 hover:text-white">
+                <svg class="w-5 h-5 md:w-4 md:h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Cinematic Full Screen Player -->
+    <div id="fullscreenPlayer" class="fixed inset-0 z-50 flex-col opacity-0 pointer-events-none transition-all duration-700 bg-black scale-[0.98] origin-bottom overflow-hidden flex">
+        
+        <!-- Dynamic Blurred Background -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/80 z-10 pointer-events-none"></div>
+            <!-- Aurora blobs -->
+            <div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-blue-500/20 rounded-full blur-[120px] animate-pulse-slow"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-purple-500/20 rounded-full blur-[120px] animate-pulse-slow" style="animation-delay: 2s"></div>
+        </div>
+
+        <!-- Top Bar (macOS Traffic Lights) -->
+        <div class="relative z-10 w-full h-14 flex items-center justify-between px-6 pt-4">
+            <div class="flex items-center gap-2 group cursor-pointer" onclick="closeFullscreen()">
+                <div class="w-3 h-3 rounded-full bg-[#ff5f56] flex items-center justify-center hover:scale-105 transition-transform shadow-[0_0_10px_rgba(255,95,86,0.6)]">
+                    <svg class="w-2 h-2 opacity-0 group-hover:opacity-100 text-black/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </div>
+                <div class="w-3 h-3 rounded-full bg-[#ffbd2e] hover:scale-105 transition-transform shadow-[0_0_10px_rgba(255,189,46,0.6)]"></div>
+                <div class="w-3 h-3 rounded-full bg-[#27c93f] hover:scale-105 transition-transform shadow-[0_0_10px_rgba(39,201,63,0.6)]"></div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-[#1ed760] animate-pulse shadow-[0_0_8px_#1ed760]"></span>
+                <span class="text-[10px] font-bold tracking-widest text-white/80 uppercase">Live Radio Stream</span>
+            </div>
+            <div class="w-10"></div> <!-- Spacer for flex alignment -->
+        </div>
+
+        <!-- Center Area -->
+        <div class="relative z-10 flex-1 flex flex-col items-center justify-center p-4 w-full max-w-2xl mx-auto mt-2">
+            
+            <!-- Large Floating Artwork -->
+            <div class="relative w-[28vh] h-[28vh] max-w-[240px] max-h-[240px] min-w-[140px] min-h-[140px] rounded-2xl md:rounded-[24px] overflow-hidden mb-6 shadow-[0_30px_60px_rgba(0,0,0,0.6)] mac-shadow transform transition-transform duration-700 hover:scale-[1.02] bg-white/5 flex items-center justify-center border border-white/10 group">
+                <img src="./logo.png" class="absolute inset-0 w-full h-full object-cover z-0 opacity-90" alt="Cover">
+                <div class="absolute inset-0 bg-gradient-to-br from-black/40 to-transparent z-10 pointer-events-none"></div>
+                <!-- Neon Glow behind artwork -->
+                <div class="absolute inset-0 bg-white/5 blur-3xl z-0 rounded-full opacity-0 group-hover:opacity-50 transition-opacity duration-1000"></div>
+            </div>
+ 
+            <!-- Station Info -->
+            <div class="text-center flex flex-col items-center w-full">
+                <h2 id="fsTitle" class="text-xl sm:text-2xl md:text-3xl font-bold text-white tracking-tight mb-1 truncate w-full px-4 drop-shadow-xl">Select a Station</h2>
+                <h3 id="fsSubtitle" class="text-xs sm:text-sm text-white/50 font-medium mb-5 drop-shadow-md">Loga FM Radio</h3>
+                
+                <!-- Modern Progress Bar -->
+                <div class="w-full max-w-md flex items-center gap-3 text-[10px] font-medium text-white/50 mb-5 px-4">
+                    <span class="tracking-widest">LIVE</span>
+                    <div class="flex-1 h-1 bg-white/10 rounded-full overflow-hidden relative group">
+                        <div class="absolute top-0 left-0 h-full w-[200%] bg-gradient-to-r from-transparent via-white/40 to-transparent animate-shimmer"></div>
+                        <div class="h-full bg-white/80 w-full rounded-full shadow-[0_0_8px_rgba(255,255,255,0.4)]"></div>
+                    </div>
+                    <div id="fsEq" class="flex items-end gap-[2px] h-2.5 w-3.5 hidden">
+                        <div class="eq-bar bg-white"></div><div class="eq-bar bg-white"></div><div class="eq-bar bg-white"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Floating Bottom Dock Controls -->
+        <div class="relative z-10 w-full pb-6 flex justify-center px-4 mt-auto">
+            <div class="glass-panel mac-shadow rounded-full px-6 py-2.5 flex items-center gap-5 sm:gap-9 border border-white/10 hover:border-white/20 transition-colors backdrop-blur-[60px] relative">
+                <button onclick="shareStation()" class="text-white/40 hover:text-white transition-all hover:scale-110"><svg class="w-4.5 h-4.5" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg></button>
+                <button onclick="document.getElementById('audioEl').currentTime -= 10;" class="text-white/50 hover:text-white transition-all hover:scale-110"><svg class="w-5.5 h-5.5 fill-current" viewBox="0 0 24 24"><path d="M19 20L9 12l10-8v16zM5 19h2V5H5v14z"/></svg></button>
+                <button id="fsPlayPauseBtn" class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center hover:scale-105 transition-transform shadow-[0_6px_20px_rgba(255,255,255,0.15)]" onclick="togglePlay()">
+                    <svg id="fsPlayIcon" class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg id="fsPauseIcon" class="w-5 h-5 fill-current hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                </button>
+                <button onclick="document.getElementById('audioEl').currentTime += 10;" class="text-white/50 hover:text-white transition-all hover:scale-110"><svg class="w-5.5 h-5.5 fill-current" viewBox="0 0 24 24"><path d="M5 4l10 8-10 8V4zm14 15h-2V5h2v14z"/></svg></button>
+                <div class="relative">
+                    <button onclick="toggleMoreMenu(event)" class="text-white/40 hover:text-white transition-all hover:scale-110"><svg class="w-4.5 h-4.5" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></button>
+                    <!-- More Menu -->
+                    <div id="moreMenu" class="absolute bottom-full right-0 mb-4 w-44 glass-panel rounded-xl py-1.5 shadow-[0_15px_30px_rgba(0,0,0,0.5)] border border-white/20 transition-all duration-300 opacity-0 scale-95 pointer-events-none origin-bottom-right">
+                        <button onclick="showToast('Added to Favorites')" class="w-full text-left px-3 py-1.5 text-[12px] text-white/90 hover:bg-white/10 transition-colors flex items-center gap-2">
+                            <svg class="w-3.5 h-3.5 text-white/50" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg> Add to Favorites
+                        </button>
+                        <button onclick="showToast('Audio Quality: High (Flac)')" class="w-full text-left px-3 py-1.5 text-[12px] text-white/90 hover:bg-white/10 transition-colors flex items-center gap-2">
+                            <svg class="w-3.5 h-3.5 text-white/50" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2-9 5 18 2-9h5"/></svg> Audio Quality
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== CONTACT SUPPORT MODAL ===================== -->
+    <div id="contactSupportModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[520px] max-w-[96vw]" style="max-height:92vh; overflow:hidden; display:flex; flex-direction:column;">
+        <!-- Title Bar -->
+        <div class="macos-titlebar shrink-0" style="padding:10px 14px 9px; border-radius: 14px 14px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('contactSupportModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Contact Support</span>
+            <div class="w-12"></div>
+        </div>
+
+        <!-- Header Banner -->
+        <div class="shrink-0 px-5 pt-5 pb-4 bg-gradient-to-r from-sky-500/10 via-blue-500/5 to-transparent border-b border-white/[0.06] flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-sky-500/20 border border-sky-400/30 flex items-center justify-center shrink-0 shadow-lg">
+                <svg class="w-6 h-6 text-sky-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+                <h2 class="text-[15px] font-semibold text-white tracking-tight">24/7 Support</h2>
+                <p class="text-[11px] text-white/50 mt-0.5">We typically respond within 24–48 hours.</p>
+            </div>
+        </div>
+
+        <!-- Form Body (scrollable) -->
+        <div class="overflow-y-auto flex-1">
+            <form id="contactSupportForm" action="https://formspree.io/f/xredjane" method="POST" class="px-5 py-4 flex flex-col gap-4">
+
+                <!-- Name -->
+                <div class="flex flex-col gap-1.5">
+                    <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">Your Name</label>
+                    <input name="name" type="text" required placeholder="Enter your full name" autocomplete="name"
+                        class="w-full bg-white/[0.06] border border-white/10 rounded-[10px] px-3.5 py-2.5 text-[13px] text-white placeholder-white/30 outline-none focus:border-sky-400/60 focus:bg-white/[0.08] transition-all">
+                </div>
+
+                <!-- From Email -->
+                <div class="flex flex-col gap-1.5">
+                    <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">From (Your Email)</label>
+                    <div class="relative">
+                        <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        <input name="email" type="email" required placeholder="yourname@email.com" autocomplete="email"
+                            class="w-full bg-white/[0.06] border border-white/10 rounded-[10px] pl-9 pr-3.5 py-2.5 text-[13px] text-white placeholder-white/30 outline-none focus:border-sky-400/60 focus:bg-white/[0.08] transition-all">
+                    </div>
+                </div>
+
+                <!-- To (Read-only display — not sent as a form field) -->
+                <div class="flex flex-col gap-1.5">
+                    <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">To</label>
+                    <div class="flex items-center gap-2.5 bg-white/[0.03] border border-white/[0.07] rounded-[10px] px-3.5 py-2.5">
+                        <svg class="w-4 h-4 text-sky-400 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 8v4l3 3"/></svg>
+                        <span class="text-[13px] text-white/60 select-none">support.loga@gmail.com</span>
+                        <span class="ml-auto text-[10px] bg-sky-500/20 text-sky-300 px-2 py-0.5 rounded-full font-medium shrink-0">Support Team</span>
+                    </div>
+                </div>
+
+                <!-- Subject -->
+                <div class="flex flex-col gap-1.5">
+                    <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">Subject</label>
+                    <input name="subject" type="text" required placeholder="Brief description of your issue" autocomplete="off"
+                        class="w-full bg-white/[0.06] border border-white/10 rounded-[10px] px-3.5 py-2.5 text-[13px] text-white placeholder-white/30 outline-none focus:border-sky-400/60 focus:bg-white/[0.08] transition-all">
+                </div>
+
+                <!-- Message -->
+                <div class="flex flex-col gap-1.5">
+                    <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">Message</label>
+                    <textarea name="message" required rows="4" placeholder="Describe your issue in detail..."
+                        class="w-full bg-white/[0.06] border border-white/10 rounded-[10px] px-3.5 py-2.5 text-[13px] text-white placeholder-white/30 outline-none focus:border-sky-400/60 focus:bg-white/[0.08] transition-all resize-none"></textarea>
+                </div>
+
+                <!-- Screenshot: Upload or URL -->
+                <div class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between">
+                        <label class="text-[11px] font-semibold text-white/50 uppercase tracking-wider">Screenshot <span class="text-white/30 normal-case tracking-normal font-normal">(optional)</span></label>
+                        <!-- Tab switcher -->
+                        <div class="flex bg-white/[0.06] rounded-[8px] p-0.5 text-[11px] font-medium gap-0.5">
+                            <button type="button" id="tabUpload" onclick="switchScreenshotTab('upload')"
+                                class="px-2.5 py-1 rounded-[6px] bg-sky-500 text-white transition-all">Upload</button>
+                            <button type="button" id="tabUrl" onclick="switchScreenshotTab('url')"
+                                class="px-2.5 py-1 rounded-[6px] text-white/50 hover:text-white/80 transition-all">URL</button>
+                        </div>
+                    </div>
+
+                    <!-- TAB: File Upload Drop Zone -->
+                    <div id="screenshotTabUpload">
+                        <label for="supportScreenshot" id="screenshotDropZone"
+                            class="relative flex flex-col items-center justify-center gap-2 border-2 border-dashed border-white/15 rounded-[12px] py-5 px-4 cursor-pointer hover:border-sky-400/50 hover:bg-sky-400/5 transition-all group overflow-hidden">
+
+                            <img id="screenshotPreview" class="hidden absolute inset-0 w-full h-full object-cover rounded-[10px] opacity-60" alt="Preview">
+                            <div id="screenshotContent" class="relative z-10 flex flex-col items-center gap-2">
+                                <svg id="screenshotIcon" class="w-7 h-7 text-white/25 group-hover:text-sky-400 transition-colors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                                <span id="screenshotLabel" class="text-[12px] text-white/40 group-hover:text-white/60 transition-colors text-center">Click or drag to attach screenshot<br><span class="text-[10px] text-white/25">PNG, JPG, WEBP · Max 5MB</span></span>
+                            </div>
+                            <button type="button" id="screenshotRemoveBtn" onclick="event.preventDefault();event.stopPropagation();removeScreenshot()" class="hidden absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-black/60 text-white/70 flex items-center justify-center hover:bg-red-500/80 hover:text-white transition-all">
+                                <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                            </button>
+                            <input type="file" id="supportScreenshot" accept="image/*" class="hidden" onchange="handleScreenshotSelect(this)">
+                        </label>
+                    </div>
+
+                    <!-- TAB: Paste URL -->
+                    <div id="screenshotTabUrl" class="hidden">
+                        <div class="relative">
+                            <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/30 pointer-events-none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                            <input id="screenshotUrlInput" type="url" placeholder="https://example.com/screenshot.png"
+                                oninput="previewUrlScreenshot(this.value)"
+                                class="w-full bg-white/[0.06] border border-white/10 rounded-[10px] pl-9 pr-3.5 py-2.5 text-[13px] text-white placeholder-white/30 outline-none focus:border-sky-400/60 focus:bg-white/[0.08] transition-all">
+                        </div>
+                        <!-- URL Preview -->
+                        <div id="urlPreviewBox" class="hidden mt-2 relative rounded-[10px] overflow-hidden border border-white/10 h-24 bg-black/30">
+                            <img id="urlPreviewImg" class="w-full h-full object-cover opacity-70" alt="URL Preview">
+                            <span class="absolute bottom-1 right-2 text-[10px] text-white/40">Preview</span>
+                        </div>
+                    </div>
+
+                    <!-- Hidden fields -->
+                    <input type="hidden" name="screenshot_url" id="screenshotUrlField">
+                </div>
+
+                <!-- Hidden subject -->
+                <input type="hidden" name="_subject" value="[Loga FM] Support Request">
+            </form>
+        </div>
+
+        <!-- Submit Footer -->
+        <div class="shrink-0 px-5 py-3.5 border-t border-white/[0.06] flex items-center justify-between gap-3 bg-white/[0.02]">
+            <span class="text-[11px] text-white/30">🔒 Sent securely via Formspree</span>
+            <div class="flex gap-2">
+                <button type="button" onclick="closeModal('contactSupportModal')" class="px-4 py-2 rounded-[9px] text-[13px] font-medium bg-white/[0.07] hover:bg-white/[0.12] text-white/70 hover:text-white transition-all">Cancel</button>
+                <button type="button" onclick="submitContactForm()" class="px-5 py-2 rounded-[9px] text-[13px] font-semibold bg-sky-500 hover:bg-sky-400 active:scale-95 text-white transition-all shadow-lg shadow-sky-500/25 flex items-center gap-2">
+                    <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Send Message
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== macOS MODAL SYSTEM ===================== -->
+
+    <!-- Shared backdrop overlay -->
+    <div id="modalOverlay" onclick="closeAllModals()" class="fixed inset-0 z-[100] bg-black/50 backdrop-blur-[6px] opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+    <!-- 1. NEW STATION MODAL -->
+    <div id="newStationModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[420px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('newStationModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">New Station</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body">
+            <div class="px-4 py-3 flex flex-col gap-2.5">
+                <div class="grid grid-cols-2 gap-2.5">
+                    <div class="macos-field-group col-span-2">
+                        <label class="macos-label">Station Name</label>
+                        <input id="newStationName" type="text" placeholder="e.g. Radio City FM" class="macos-input">
+                    </div>
+                    <div class="macos-field-group col-span-2">
+                        <label class="macos-label">Stream URL</label>
+                        <input id="newStationUrl" type="url" placeholder="https://stream.example.com/radio.mp3" class="macos-input">
+                    </div>
+                    <div class="macos-field-group">
+                        <label class="macos-label">Language</label>
+                        <select id="newStationLang" class="macos-input">
+                            <option value="Tamil">Tamil</option>
+                            <option value="Telugu">Telugu</option>
+                            <option value="Hindi">Hindi</option>
+                            <option value="Malayalam">Malayalam</option>
+                            <option value="Kannada">Kannada</option>
+                        </select>
+                    </div>
+                    <div class="macos-field-group">
+                        <label class="macos-label">Description</label>
+                        <input id="newStationDesc" type="text" placeholder="Short description" class="macos-input">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-end gap-2 px-4 py-3 border-t border-white/[0.06]">
+            <button onclick="closeModal('newStationModal')" class="macos-btn-secondary">Cancel</button>
+            <button onclick="saveNewStation()" class="macos-btn-primary">Add Station</button>
+        </div>
+    </div>
+
+    <!-- 2. OPEN STREAM URL MODAL -->
+    <div id="streamUrlModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[440px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('streamUrlModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Open Stream URL</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body">
+            <div class="px-4 py-3.5 flex flex-col gap-3">
+                <p class="text-[11px] text-white/55 leading-relaxed">Paste any live streaming audio URL (AAC, MP3, Icecast stream) to play it directly.</p>
+                <div class="macos-field-group">
+                    <label class="macos-label">Stream URL</label>
+                    <input id="openStreamUrl" type="url" placeholder="https://live.stream.url/audio.mp3" class="macos-input" onkeydown="if(event.key==='Enter') connectStream()">
+                </div>
+                <div id="streamConnecting" class="hidden flex-col items-center gap-2 py-2">
+                    <div class="flex gap-1 items-center">
+                        <div class="w-1.5 h-1.5 bg-sky-400 rounded-full animate-bounce" style="animation-delay:0s"></div>
+                        <div class="w-1.5 h-1.5 bg-sky-400 rounded-full animate-bounce" style="animation-delay:0.1s"></div>
+                        <div class="w-1.5 h-1.5 bg-sky-400 rounded-full animate-bounce" style="animation-delay:0.2s"></div>
+                    </div>
+                    <span class="text-[10px] text-sky-400">Connecting to stream...</span>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-end gap-2 px-4 py-3 border-t border-white/[0.06]">
+            <button onclick="closeModal('streamUrlModal')" class="macos-btn-secondary">Cancel</button>
+            <button onclick="connectStream()" class="macos-btn-primary">Connect Stream</button>
+        </div>
+    </div>
+
+    <!-- 3. RECENTLY PLAYED PANEL (slide-in from right) -->
+    <div id="recentlyPlayedPanel" class="fixed top-7 right-0 bottom-0 z-[110] w-[300px] max-w-[90vw] macos-sheet flex flex-col translate-x-full transition-transform duration-300">
+        <div class="macos-titlebar rounded-none border-b border-white/8">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('recentlyPlayedPanel')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Recently Played</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="flex-1 overflow-y-auto p-3">
+            <div id="recentlyPlayedList" class="flex flex-col gap-2">
+                <div class="text-center text-white/30 text-[12px] py-10">No stations played yet.<br>Start streaming to see history.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. SETTINGS WINDOW -->
+    <div id="settingsWindow" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[480px] max-w-[95vw]" style="height: min(390px, calc(100vh - 100px));">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('settingsWindow')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Settings — Loga FM Radio</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="flex overflow-hidden" style="flex: 1; min-height: 0;">
+            <!-- Sidebar tabs -->
+            <div class="w-32 border-r border-white/[0.06] flex flex-col gap-0.5 p-1.5 shrink-0 bg-white/[0.01]">
+                <button onclick="setSettingsTab('appearance')" id="tab-appearance" class="settings-tab active">🎨 Appearance</button>
+                <button onclick="setSettingsTab('audio')" id="tab-audio" class="settings-tab">🔊 Audio</button>
+                <button onclick="setSettingsTab('streaming')" id="tab-streaming" class="settings-tab">📡 Streaming</button>
+                <button onclick="setSettingsTab('language')" id="tab-language" class="settings-tab">🌐 Language</button>
+                <button onclick="setSettingsTab('notifications')" id="tab-notifications" class="settings-tab">🔔 Notifications</button>
+                <button onclick="setSettingsTab('shortcuts')" id="tab-shortcuts" class="settings-tab">⌨️ Shortcuts</button>
+            </div>
+            <!-- Content Area with Independent Scroll -->
+            <div class="flex-1 overflow-y-auto p-4 text-[12px] macos-window-body">
+                <div id="settings-appearance" class="settings-panel">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Appearance</h3>
+                    <div class="macos-setting-row">
+                        <span class="text-white/70">Theme</span>
+                        <select id="themeSelect" class="macos-input w-auto text-[11px] py-0.5 px-2" onchange="setTheme(this.value)">
+                            <option value="dark">Dark (macOS)</option>
+                            <option value="light">Light</option>
+                            <option value="auto">Auto (System)</option>
+                        </select>
+                    </div>
+                    <div class="macos-setting-row">
+                        <span class="text-white/70">Accent Color</span>
+                        <div class="flex gap-1.5">
+                            <div class="w-3.5 h-3.5 rounded-full bg-sky-400 cursor-pointer ring-2 ring-white/30"></div>
+                            <div class="w-3.5 h-3.5 rounded-full bg-green-400 cursor-pointer"></div>
+                            <div class="w-3.5 h-3.5 rounded-full bg-purple-400 cursor-pointer"></div>
+                            <div class="w-3.5 h-3.5 rounded-full bg-rose-400 cursor-pointer"></div>
+                        </div>
+                    </div>
+                    <div class="macos-setting-row">
+                        <span class="text-white/70">Sidebar Width</span>
+                        <input type="range" min="200" max="320" value="240" class="w-20">
+                    </div>
+                    <div class="macos-setting-row">
+                        <span class="text-white/70">Show EQ Animation</span>
+                        <label class="macos-toggle"><input type="checkbox" checked><span class="macos-toggle-slider"></span></label>
+                    </div>
+                </div>
+                <div id="settings-audio" class="settings-panel hidden">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Audio</h3>
+                    <div class="macos-setting-row"><span class="text-white/70">Default Volume</span><input type="range" min="0" max="100" value="80" class="w-20"></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Auto-play on Open</span><label class="macos-toggle"><input type="checkbox"><span class="macos-toggle-slider"></span></label></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Buffer Size</span><select class="macos-input w-auto text-[11px] py-0.5 px-2"><option>Small (Low Latency)</option><option selected>Medium</option><option>Large (Stable)</option></select></div>
+                </div>
+                <div id="settings-streaming" class="settings-panel hidden">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Streaming Quality</h3>
+                    <div class="macos-setting-row"><span class="text-white/70">Preferred Quality</span><select class="macos-input w-auto text-[11px] py-0.5 px-2"><option>Auto</option><option>Low (64kbps)</option><option selected>High (128kbps)</option><option>HD (320kbps)</option><option>FLAC</option></select></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Reconnect on Failure</span><label class="macos-toggle"><input type="checkbox" checked><span class="macos-toggle-slider"></span></label></div>
+                </div>
+                <div id="settings-language" class="settings-panel hidden">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Language</h3>
+                    <div class="macos-setting-row"><span class="text-white/70">App Language</span><select class="macos-input w-auto text-[11px] py-0.5 px-2"><option selected>English</option><option>தமிழ்</option><option>हिन्दी</option><option>తెలుగు</option></select></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Default Station</span><select class="macos-input w-auto text-[11px] py-0.5 px-2"><option>All</option><option selected>Tamil</option><option>Telugu</option><option>Hindi</option><option>Malayalam</option></select></div>
+                </div>
+                <div id="settings-notifications" class="settings-panel hidden">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Notifications</h3>
+                    <div class="macos-setting-row"><span class="text-white/70">Station Alerts</span><label class="macos-toggle"><input type="checkbox" checked><span class="macos-toggle-slider"></span></label></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Error alerts</span><label class="macos-toggle"><input type="checkbox" checked><span class="macos-toggle-slider"></span></label></div>
+                </div>
+                <div id="settings-shortcuts" class="settings-panel hidden">
+                    <h3 class="text-white font-semibold text-[12px] mb-2.5">Keyboard Shortcuts</h3>
+                    <div class="flex flex-col gap-1.5">
+                        <div class="macos-setting-row"><span class="text-white/70">Play / Pause</span><kbd class="macos-kbd">Space</kbd></div>
+                        <div class="macos-setting-row"><span class="text-white/70">Spotlight Search</span><kbd class="macos-kbd">⌘ F</kbd></div>
+                        <div class="macos-setting-row"><span class="text-white/70">Full Screen</span><kbd class="macos-kbd">⌃⌘ F</kbd></div>
+                        <div class="macos-setting-row"><span class="text-white/70">Favorites</span><kbd class="macos-kbd">⌘ D</kbd></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-end px-3 py-2 border-t border-white/[0.06] shrink-0">
+            <button onclick="closeModal('settingsWindow')" class="macos-btn-secondary">Done</button>
+        </div>
+    </div>
+
+    <!-- 5. QUIT CONFIRMATION DIALOG -->
+    <div id="quitDialog" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[280px] max-w-[90vw]">
+        <div class="p-5 flex flex-col items-center text-center gap-3">
+            <div class="w-10 h-10 rounded-xl overflow-hidden shadow-lg">
+                <img src="./logo.png" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h3 class="text-white font-semibold text-[13px]">Quit Loga FM Radio?</h3>
+                <p class="text-white/50 text-[11px] mt-1 leading-normal">Are you sure you want to quit the application? All active stream playbacks will stop immediately.</p>
+            </div>
+            <div class="flex gap-2 w-full mt-1.5">
+                <button onclick="closeModal('quitDialog')" class="macos-btn-secondary flex-1 py-1 text-[11px]">Cancel</button>
+                <button onclick="document.getElementById('audioEl').pause(); showToast('Goodbye! 👋'); closeModal('quitDialog');" class="macos-btn-danger flex-1 py-1 text-[11px]">Quit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. SPOTLIGHT SEARCH OVERLAY -->
+    <div id="spotlightOverlay" class="fixed inset-0 z-[120] flex flex-col items-center pt-[12vh] bg-black/40 backdrop-blur-[8px] opacity-0 pointer-events-none transition-all duration-200">
+        <div class="w-[540px] max-w-[92vw]" onclick="event.stopPropagation()">
+            <div class="macos-search-bar" style="padding:10px 14px;">
+                <svg class="w-4 h-4 text-white/40 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="spotlightInput" type="text" placeholder="Search stations, languages, genres..." 
+                    class="flex-1 bg-transparent border-none outline-none text-[15px] text-white placeholder-white/30"
+                    oninput="runSpotlight(this.value)"
+                    onkeydown="if(event.key==='Escape') closeSpotlight()">
+                <kbd class="macos-kbd text-[9px] px-1.5 py-0.5">Esc</kbd>
+            </div>
+            <div id="spotlightResults" class="mt-2 macos-sheet rounded-xl overflow-hidden max-h-[40vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- 7. FIND STATION ADVANCED SEARCH -->
+    <div id="findStationModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[440px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('findStationModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Find Station</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body">
+            <div class="p-4 flex flex-col gap-3">
+                <input id="findStationQuery" type="text" placeholder="Search by name..." class="macos-input" oninput="runFindStation()">
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="macos-label">Language</label>
+                        <select id="findLang" class="macos-input" onchange="runFindStation()">
+                            <option value="">Any</option>
+                            <option value="Tamil">Tamil</option>
+                            <option value="Telugu">Telugu</option>
+                            <option value="Hindi">Hindi</option>
+                            <option value="Malayalam">Malayalam</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="macos-label">Country</label>
+                        <select id="findCountry" class="macos-input" onchange="runFindStation()">
+                            <option value="">Any</option>
+                            <option value="India">India</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="findResults" class="max-h-[160px] overflow-y-auto flex flex-col gap-1 mt-1"></div>
+            </div>
+        </div>
+        <div class="flex justify-end px-4 py-3 border-t border-white/[0.06]">
+            <button onclick="closeModal('findStationModal')" class="macos-btn-secondary">Done</button>
+        </div>
+    </div>
+
+    <!-- 8. IMPORT PLAYLIST MODAL -->
+    <div id="importPlaylistModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[380px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('importPlaylistModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Import Playlist</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body">
+            <div class="p-4 flex flex-col gap-3">
+                <div id="dropZone" class="border-2 border-dashed border-white/15 rounded-xl p-6 flex flex-col items-center gap-2 text-center cursor-pointer hover:border-sky-400/40 transition-colors"
+                    ondragover="event.preventDefault(); this.classList.add('border-sky-400','bg-sky-400/10')"
+                    ondragleave="this.classList.remove('border-sky-400','bg-sky-400/10')"
+                    ondrop="handlePlaylistDrop(event)"
+                    onclick="document.getElementById('playlistFileInput').click()">
+                    <svg class="w-6 h-6 text-white/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <p class="text-white/50 text-[11px]">Drop playlist file here or click to browse</p>
+                    <p class="text-white/30 text-[9px]">Supports .m3u, .pls, .json</p>
+                </div>
+                <input type="file" id="playlistFileInput" accept=".m3u,.pls,.json" class="hidden" onchange="handlePlaylistFile(this)">
+            </div>
+        </div>
+        <div class="flex justify-end px-4 py-3 border-t border-white/[0.06]">
+            <button onclick="closeModal('importPlaylistModal')" class="macos-btn-secondary">Cancel</button>
+        </div>
+    </div>
+
+    <!-- 9. ABOUT MODAL -->
+    <div id="aboutModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[340px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('aboutModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">About Loga FM Radio</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body overflow-hidden">
+            <div class="p-6 flex flex-col items-center text-center">
+                <div class="w-20 h-20 rounded-2xl overflow-hidden shadow-2xl mb-4 hover:scale-105 transition-transform duration-300">
+                    <img src="./logo.png" class="w-full h-full object-cover">
+                </div>
+                <h2 class="text-white font-bold text-lg">Loga FM Radio</h2>
+                <p class="text-white/60 text-xs mb-3">Version 1.0</p>
+                <p class="text-white/80 text-sm mb-4">Premium Global FM Streaming Experience</p>
+                <div class="w-full h-px bg-white/10 mb-4"></div>
+                <p class="text-white/60 text-xs mb-1">Created by:</p>
+                <a href="https://loganathan.site" target="_blank" class="text-sky-400 font-semibold hover:text-sky-300 hover:drop-shadow-[0_0_8px_rgba(56,189,248,0.5)] hover:-translate-y-0.5 transition-all flex items-center gap-1.5">
+                    Loganathan.site
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+                <div class="flex gap-3 mt-5 text-white/40 justify-center">
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/5">React</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/5">Next.js</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/5">Tailwind</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/5">Framer</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. SHORTCUTS MODAL -->
+    <div id="shortcutsModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[520px] max-w-[95vw]" style="height: min(480px, calc(100vh - 80px));">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('shortcutsModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Keyboard Shortcuts</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="flex flex-col h-full overflow-hidden">
+            <div class="flex p-2 border-b border-white/5 shrink-0 gap-2">
+                 <button class="flex-1 py-1 text-xs rounded bg-white/10 text-white font-medium transition-colors" onclick="document.getElementById('winShortcuts').classList.remove('hidden'); document.getElementById('macShortcuts').classList.add('hidden'); this.classList.add('bg-white/10','text-white'); this.classList.remove('text-white/50'); this.nextElementSibling.classList.remove('bg-white/10','text-white'); this.nextElementSibling.classList.add('text-white/50');">Windows</button>
+                 <button class="flex-1 py-1 text-xs rounded text-white/50 font-medium transition-colors" onclick="document.getElementById('macShortcuts').classList.remove('hidden'); document.getElementById('winShortcuts').classList.add('hidden'); this.classList.add('bg-white/10','text-white'); this.classList.remove('text-white/50'); this.previousElementSibling.classList.remove('bg-white/10','text-white'); this.previousElementSibling.classList.add('text-white/50');">macOS</button>
+            </div>
+            <div class="macos-window-body p-4 text-[12px] overflow-y-auto">
+                <div id="winShortcuts" class="flex flex-col gap-1.5">
+                    <div class="macos-setting-row"><span class="text-white/70">Play / Pause</span><kbd class="macos-kbd">Space</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Search Radio</span><kbd class="macos-kbd">Ctrl + K</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Fullscreen Player</span><kbd class="macos-kbd">F11</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Open Settings</span><kbd class="macos-kbd">Ctrl + ,</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Mute Audio</span><kbd class="macos-kbd">Ctrl + M</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Volume Up</span><kbd class="macos-kbd">Ctrl + ↑</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Volume Down</span><kbd class="macos-kbd">Ctrl + ↓</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Next Station</span><kbd class="macos-kbd">Ctrl + →</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Previous Station</span><kbd class="macos-kbd">Ctrl + ←</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Add to Favorites</span><kbd class="macos-kbd">Ctrl + D</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Open Help</span><kbd class="macos-kbd">F1</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Refresh Stream</span><kbd class="macos-kbd">Ctrl + R</kbd></div>
+                    <div class="macos-setting-row border-b-0"><span class="text-white/70">Quit App</span><kbd class="macos-kbd">Alt + F4</kbd></div>
+                </div>
+                <div id="macShortcuts" class="flex flex-col gap-1.5 hidden">
+                    <div class="macos-setting-row"><span class="text-white/70">Play / Pause</span><kbd class="macos-kbd">Space</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Search Radio</span><kbd class="macos-kbd">⌘ + K</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Fullscreen Player</span><kbd class="macos-kbd">⌃ + ⌘ + F</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Open Settings</span><kbd class="macos-kbd">⌘ + ,</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Mute Audio</span><kbd class="macos-kbd">⌘ + M</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Volume Up</span><kbd class="macos-kbd">⌘ + ↑</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Volume Down</span><kbd class="macos-kbd">⌘ + ↓</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Next Station</span><kbd class="macos-kbd">⌘ + →</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Previous Station</span><kbd class="macos-kbd">⌘ + ←</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Add to Favorites</span><kbd class="macos-kbd">⌘ + D</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Open Help</span><kbd class="macos-kbd">⌘ + ?</kbd></div>
+                    <div class="macos-setting-row"><span class="text-white/70">Refresh Stream</span><kbd class="macos-kbd">⌘ + R</kbd></div>
+                    <div class="macos-setting-row border-b-0"><span class="text-white/70">Quit App</span><kbd class="macos-kbd">⌘ + Q</kbd></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 11. STREAMING HELP MODAL -->
+    <div id="streamingHelpModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[460px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('streamingHelpModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Streaming Help</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body p-4 flex flex-col gap-3 text-[12px]">
+            <div class="bg-white/5 border border-white/10 rounded-lg p-3">
+                <h3 class="text-white font-medium mb-1 flex items-center gap-2"><svg class="w-4 h-4 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>Audio not playing?</h3>
+                <p class="text-white/60">Ensure you have allowed autoplay permissions in your browser. Some streams may be temporarily offline or geo-blocked.</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-lg p-3">
+                <h3 class="text-white font-medium mb-1 flex items-center gap-2"><svg class="w-4 h-4 text-orange-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>Frequent Buffering</h3>
+                <p class="text-white/60">If the stream cuts out, try lowering the Audio Quality from the Playback menu or connect to a faster network.</p>
+            </div>
+            <button class="macos-btn-secondary w-full py-2 mt-2" onclick="showToast('Reconnecting stream...'); closeModal('streamingHelpModal')">Reconnect Stream</button>
+        </div>
+    </div>
+
+    <!-- 12. CONTACT SUPPORT MODAL -->
+    <div id="contactModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[420px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('contactModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Contact Support</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body p-5 flex flex-col gap-3">
+            <div>
+                <label class="macos-label">Name</label>
+                <input type="text" class="macos-input w-full" placeholder="John Doe">
+            </div>
+            <div>
+                <label class="macos-label">Email</label>
+                <input type="email" class="macos-input w-full" placeholder="john@example.com">
+            </div>
+            <div>
+                <label class="macos-label">Message</label>
+                <textarea class="macos-input w-full resize-none h-24" placeholder="How can we help?"></textarea>
+            </div>
+            <div class="flex flex-col gap-2 mt-2">
+                <button class="macos-btn-secondary bg-sky-500/20 text-sky-400 hover:bg-sky-500/30 border-sky-500/30 font-medium py-1.5" onclick="showToast('Message Sent! ✉️'); closeModal('contactModal')">Send Message</button>
+                <div class="flex gap-2">
+                    <button class="macos-btn-secondary flex-1" onclick="openModal('discordModal'); closeModal('contactModal')">Join Discord</button>
+                    <button class="macos-btn-secondary flex-1" onclick="window.open('https://loganathan.site', '_blank')">Website</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 13. REPORT BUG MODAL -->
+    <div id="reportBugModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[440px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('reportBugModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Report Bug</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body p-5 flex flex-col gap-4">
+            <p class="text-white/70 text-[12px]">Found a glitch? Let us know so we can fix it.</p>
+            <div>
+                <label class="macos-label">Description</label>
+                <textarea class="macos-input w-full resize-none h-20" placeholder="Steps to reproduce the bug..."></textarea>
+            </div>
+            <div class="border-2 border-dashed border-white/10 rounded-lg p-4 text-center cursor-pointer hover:bg-white/5 transition-colors">
+                <svg class="w-5 h-5 text-white/40 mx-auto mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                <p class="text-white/50 text-[11px]">Upload Screenshot (Optional)</p>
+            </div>
+            <div class="bg-white/5 rounded px-3 py-2 flex items-center justify-between text-[11px]">
+                <span class="text-white/50">Device Info</span>
+                <span class="text-white/80 font-mono">Detected Automatically</span>
+            </div>
+            <button class="macos-btn-secondary bg-red-500/20 text-red-400 hover:bg-red-500/30 border-red-500/30 font-medium py-1.5" onclick="showToast('Bug reported successfully! 🐛'); closeModal('reportBugModal')">Submit Report</button>
+        </div>
+    </div>
+
+    <!-- 14. CHECK FOR UPDATES MODAL -->
+    <div id="updatesModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[340px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('updatesModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Software Update</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body p-6 flex flex-col items-center text-center">
+            <div id="updateLoader" class="w-12 h-12 mb-4 relative flex items-center justify-center">
+                 <svg class="w-10 h-10 text-white/20 absolute animate-spin" style="animation-duration: 3s;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="10 5"><circle cx="12" cy="12" r="10"></circle></svg>
+                 <svg class="w-6 h-6 text-sky-400 absolute animate-spin" style="animation-direction: reverse; animation-duration: 2s;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="8 4"><circle cx="12" cy="12" r="6"></circle></svg>
+            </div>
+            <div id="updateStatus" class="flex flex-col items-center hidden">
+                <div class="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center mb-3">
+                    <svg class="w-6 h-6 text-green-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <h3 class="text-white font-semibold mb-1">Up to date</h3>
+                <p class="text-white/60 text-[11px] mb-4">You are using the latest version of Loga FM Radio.</p>
+            </div>
+            <h3 id="updateCheckingText" class="text-white font-medium mb-1">Checking for updates...</h3>
+            <div class="flex gap-2 w-full mt-2">
+                <button id="updateCloseBtn" class="macos-btn-secondary flex-1 py-1.5 hidden" onclick="closeModal('updatesModal')">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 15. DISCORD MODAL -->
+    <div id="discordModal" class="macos-window fixed z-[110] top-1/2 left-1/2 w-[340px] max-w-[95vw]">
+        <div class="macos-titlebar" style="padding:8px 14px 7px; border-radius: 12px 12px 0 0;">
+            <div class="flex gap-1.5">
+                <button class="traffic-light bg-[#ff5f56]" onclick="closeModal('discordModal')"></button>
+                <button class="traffic-light bg-[#ffbd2e]"></button>
+                <button class="traffic-light bg-[#27c93f]"></button>
+            </div>
+            <span class="macos-titlebar-text">Community</span>
+            <div class="w-12"></div>
+        </div>
+        <div class="macos-window-body p-6 flex flex-col items-center text-center">
+            <div class="w-16 h-16 bg-[#5865F2] rounded-2xl flex items-center justify-center shadow-[0_8px_24px_rgba(88,101,242,0.4)] mb-4 hover:scale-105 transition-transform cursor-pointer" onclick="window.open('https://discord.com', '_blank')">
+                <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>
+            </div>
+            <h2 class="text-white font-bold text-lg mb-1">Join the Community</h2>
+            <p class="text-white/60 text-xs mb-4">Connect with other listeners, request features, and get fast support.</p>
+            <div class="flex items-center gap-2 mb-4 bg-white/5 rounded-full px-3 py-1 border border-white/10">
+                <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                <span class="text-white/80 text-[10px] font-medium">142 Members Online</span>
+            </div>
+            <button class="bg-[#5865F2] hover:bg-[#4752C4] text-white font-medium w-full py-2 rounded-lg transition-colors" onclick="window.open('https://discord.com', '_blank')">Accept Invite</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[200] glass-panel px-6 py-3 rounded-full text-[13px] font-medium text-white shadow-[0_20px_40px_rgba(0,0,0,0.4)] transition-all duration-300 opacity-0 translate-y-[-20px] pointer-events-none">
+        Notification
+    </div>
+
+    <script>
+        window.showToast = (message) => {
+            const toast = document.getElementById("toast");
+            toast.textContent = message;
+            toast.classList.remove("opacity-0", "translate-y-[-20px]");
+            toast.classList.add("opacity-100", "translate-y-0");
+            setTimeout(() => {
+                toast.classList.remove("opacity-100", "translate-y-0");
+                toast.classList.add("opacity-0", "translate-y-[-20px]");
+            }, 3000);
+        };
+
+        window.shareStation = () => {
+            if (!activeStation) {
+                showToast("Play a station first to share!");
+                return;
+            }
+            if (navigator.share) {
+                navigator.share({
+                    title: activeStation.name,
+                    text: `Listening to ${activeStation.name} on Loga FM Radio!`,
+                    url: window.location.href,
+                }).catch((error) => console.log('Error sharing:', error));
+            } else {
+                navigator.clipboard.writeText(window.location.href);
+                showToast("Link copied to clipboard!");
+            }
+        };
+
+        window.toggleMoreMenu = (e) => {
+            e.stopPropagation();
+            const menu = document.getElementById("moreMenu");
+            if (menu.classList.contains("opacity-0")) {
+                menu.classList.remove("opacity-0", "scale-95", "pointer-events-none");
+                menu.classList.add("opacity-100", "scale-100");
+            } else {
+                menu.classList.remove("opacity-100", "scale-100");
+                menu.classList.add("opacity-0", "scale-95", "pointer-events-none");
+            }
+        };
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            const menu = document.getElementById("moreMenu");
+            if (menu && !menu.classList.contains("opacity-0") && !e.target.closest("#moreMenu")) {
+                menu.classList.remove("opacity-100", "scale-100");
+                menu.classList.add("opacity-0", "scale-95", "pointer-events-none");
+            }
+        });
+
+        // Update Clock
+        setInterval(() => {
+            const now = new Date();
+            document.getElementById('clock').innerText = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        }, 1000);
+
+        const languages = [
+            { id: "Tamil", label: "தமிழ்" },
+            { id: "Telugu", label: "తెలుగు" },
+            { id: "Kannada", label: "ಕನ್ನಡ" },
+            { id: "Hindi", label: "हिंदी" },
+            { id: "Malayalam", label: "മലയാളം" }
+        ];
+
+        const stations = [
+            // Tamil
+            { id: "t1", name: "Tamilmurasam", url: "https://tamilmurasam.radioca.st/stream", description: "Leading Tamil Nation Radio In Norway!", country: "Norway", lang: "Tamil" },
+            { id: "t2", name: "TAMIL AI FM", url: "https://servidor23.brlogic.com:7072/live", description: "24hrs Tamil Digital Radio from Malaysia", country: "Malaysia", lang: "Tamil" },
+            { id: "t3", name: "CMR Tamil HD", url: "https://live.cmr24.fm/CMR/TamilHD-MQ/icecast.audio", description: "Canadian Multicultural Radio Tamil HD", country: "Canada", lang: "Tamil" },
+            // Telugu
+            { id: "te1", name: "Radiosai Telugu", url: "https://stream.radiosai.org:8020/", description: "Radiosai Telugu Stream", country: "India", lang: "Telugu" },
+            { id: "te2", name: "Shalom Beats Radio Telugu", url: "http://rd.shalombeatsradio.com:9190/stream", description: "Shalom Beats Radio Telugu", country: "India", lang: "Telugu" },
+            { id: "te3", name: "Kushi FM", url: "https://fm.thamizhinifm.com/listen/kushifm/radio.mp3", description: "Telugu FM, Online Telugu FM", country: "India", lang: "Telugu" },
+            // Hindi
+            { id: "h1", name: "Hindi Desi Bollywood", url: "https://cast2.asurahosting.com/proxy/hindi/stream", description: "Best of Hindi Desi Bollywood", country: "India", lang: "Hindi" },
+            { id: "h2", name: "Mixify Hindi Hits", url: "https://server.mixify.in/listen/new_hits/radio.mp3", description: "Hindi Radio Station", country: "India", lang: "Hindi" },
+            { id: "h3", name: "Mixify 90's Hits", url: "https://server.mixify.in/listen/listen/radio.mp3", description: "Hindi Radio Station", country: "India", lang: "Hindi" },
+            { id: "h4", name: "Hand of Jesus Hindi", url: "http://66.55.145.43:7606/", description: "Hindi Christian Radio", country: "India", lang: "Hindi" },
+            // Malayalam
+            { id: "m1", name: "Revive Radio Malayalam", url: "https://gains.reviveradio.net/proxy/revivemalayalam/stream", description: "Revive Radio Malayalam", country: "India", lang: "Malayalam" },
+            { id: "m2", name: "Radio Me Malayalam", url: "https://freestream.hu:9500/radiome", description: "Radio Me Malayalam", country: "India", lang: "Malayalam" },
+            { id: "m3", name: "Radio 98.6 FM Malayalam", url: "http://vokcast.bluecast.in:8227/986fm", description: "Radio 98.6 FM Malayalam", country: "India", lang: "Malayalam" },
+            { id: "m4", name: "Radio Delhi Malayalam", url: "http://94.23.30.114:8043/rdm", description: "Radio Delhi Malayalam", country: "India", lang: "Malayalam" },
+            { id: "m5", name: "Premam Fm", url: "https://fm.thamizhinifm.com/listen/thamizhinifm.com/radio.mp3", description: "Premam Fm", country: "India", lang: "Malayalam" }
+        ];
+
+        let activeLanguage = "Tamil";
+        let activeStation = null;
+        let isPlaying = false;
+
+        // Theme Management
+        window.setTheme = (theme) => {
+            localStorage.setItem('loga-fm-theme', theme);
+            const selectEl = document.getElementById('themeSelect');
+            if (selectEl) selectEl.value = theme;
+            
+            if (theme === 'light') {
+                document.body.classList.add('theme-light');
+            } else if (theme === 'dark') {
+                document.body.classList.remove('theme-light');
+            } else {
+                // Auto (System)
+                const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+                if (systemPrefersDark.matches) {
+                    document.body.classList.remove('theme-light');
+                } else {
+                    document.body.classList.add('theme-light');
+                }
+            }
+        };
+
+        // Listen for system theme changes if set to auto
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+            const currentTheme = localStorage.getItem('loga-fm-theme') || 'dark';
+            if (currentTheme === 'auto') {
+                if (e.matches) {
+                    document.body.classList.remove('theme-light');
+                } else {
+                    document.body.classList.add('theme-light');
+                }
+            }
+        });
+
+        // Initialize Theme on load
+        const savedTheme = localStorage.getItem('loga-fm-theme') || 'dark';
+        setTimeout(() => window.setTheme(savedTheme), 100);
+
+
+        // ---- Favorites ----
+        let favorites = new Set(JSON.parse(localStorage.getItem('loga-fm-favorites') || '[]'));
+
+        window.toggleFavorite = (id) => {
+            if (favorites.has(id)) {
+                favorites.delete(id);
+                showToast('Removed from Favorites');
+            } else {
+                favorites.add(id);
+                showToast('❤️ Added to Favorites!');
+            }
+            localStorage.setItem('loga-fm-favorites', JSON.stringify([...favorites]));
+            renderContent();
+        };
+
+        const radioGrid = document.getElementById("radioGrid");
+        const contentArea = document.getElementById("contentArea");
+        const sectionTitle = document.getElementById("sectionTitle");
+        const searchInput = document.getElementById("searchInput");
+        const languageList = document.getElementById("languageList");
+        const audioEl = document.getElementById("audioEl");
+        const playerEl = document.getElementById("player");
+        const fullscreenPlayer = document.getElementById("fullscreenPlayer");
+
+        function openFullscreen() {
+            fullscreenPlayer.classList.remove("pointer-events-none", "opacity-0", "scale-[0.98]");
+            fullscreenPlayer.classList.add("opacity-100", "scale-100");
+        }
+
+        function closeFullscreen() {
+            fullscreenPlayer.classList.remove("opacity-100", "scale-100");
+            fullscreenPlayer.classList.add("opacity-0", "scale-[0.98]", "pointer-events-none");
+        }
+
+        function renderSidebar() {
+            languageList.innerHTML = "";
+            languages.forEach(lang => {
+                const div = document.createElement("div");
+                div.className = `nav-item flex items-center justify-between px-3 py-1.5 cursor-pointer ${activeLanguage === lang.id ? 'active bg-white/10' : ''}`;
+                div.onclick = () => setActiveLanguage(lang.id);
+                
+                div.innerHTML = `
+                    <div class="flex items-center gap-2.5">
+                        <svg class="w-3.5 h-3.5 opacity-70" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3v0a2 2 0 0 1 2 2v0c0 1.1.9 2 2 2v0a2 2 0 0 0 2-2v0c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2v0a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg>
+                        ${lang.label}
+                    </div>
+                `;
+                languageList.appendChild(div);
+            });
+        }
+
+        window.setActiveLanguage = (lang) => {
+            activeLanguage = lang;
+            renderSidebar();
+            renderContent();
+        };
+
+        function renderContent() {
+            sectionTitle.textContent = activeLanguage === 'Favorites' ? '❤️ Favorites' : activeLanguage;
+            contentArea.style.opacity = "0";
+
+            // Update active nav state
+            document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+            if (activeLanguage === 'Favorites') {
+                document.getElementById('navFavorites')?.classList.add('active');
+            } else if (activeLanguage === 'All') {
+                document.getElementById('navHome')?.classList.add('active');
+            }
+
+            // Update favorites count badge
+            const favCountEl = document.getElementById('favCount');
+            if (favorites.size > 0) {
+                favCountEl.textContent = favorites.size;
+                favCountEl.classList.remove('hidden');
+            } else {
+                favCountEl.classList.add('hidden');
+            }
+            
+            setTimeout(() => {
+                if (activeLanguage === 'Favorites') {
+                    const favList = stations.filter(s => favorites.has(s.id));
+                    if (favList.length === 0) {
+                        radioGrid.innerHTML = `
+                            <div class="col-span-full flex items-center justify-center py-20">
+                                <div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center max-w-sm border-white/5">
+                                    <div class="w-16 h-16 rounded-full bg-rose-500/10 flex items-center justify-center mb-4">
+                                        <svg class="w-8 h-8 text-rose-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                    </div>
+                                    <h3 class="text-xl font-bold mb-1">No Favorites Yet</h3>
+                                    <p class="text-[13px] text-white/50">Tap the ❤️ heart on any station card to save it here.</p>
+                                </div>
+                            </div>
+                        `;
+                    } else {
+                        radioGrid.innerHTML = "";
+                        favList.forEach(station => {
+                            const isActive = activeStation && activeStation.id === station.id;
+                            const isStationPlaying = isActive && isPlaying;
+                            const isFav = favorites.has(station.id);
+                            const card = document.createElement("div");
+                            card.className = "album-card group cursor-pointer flex flex-col gap-2";
+                            card.innerHTML = `
+                                <div class="relative w-full aspect-square rounded-[10px] overflow-hidden bg-white/5 border border-white/10 shadow-lg">
+                                    <div class="absolute inset-0 flex items-center justify-center bg-black/20">
+                                        <img src="./logo.png" class="w-full h-full object-cover opacity-80" alt="Cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/40 play-overlay flex items-center justify-center backdrop-blur-[2px]" onclick="toggleStation('${station.id}')">
+                                        <div class="w-12 h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white shadow-lg border border-white/20 hover:scale-110 hover:bg-white/30 transition-all">
+                                            ${isStationPlaying ? '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>' : '<svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'}
+                                        </div>
+                                    </div>
+                                    ${isActive ? '<div class="absolute top-2 right-2 w-2 h-2 rounded-full bg-neon-green shadow-[0_0_8px_#1ed760] animate-pulse"></div>' : ''}
+                                    <button onclick="event.stopPropagation(); toggleFavorite('${station.id}')" class="absolute bottom-2 right-2 w-7 h-7 rounded-full flex items-center justify-center bg-black/50 backdrop-blur-sm border border-white/10 transition-all hover:scale-110">
+                                        <svg class="w-4 h-4 ${isFav ? 'text-rose-400 fill-rose-400' : 'text-white/60'}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                    </button>
+                                </div>
+                                <div class="px-0.5">
+                                    <h3 class="text-[13px] font-semibold text-white/90 truncate leading-tight">${station.name}</h3>
+                                    <p class="text-[11px] text-white/50 truncate mt-0.5">${station.description}</p>
+                                </div>
+                            `;
+                            radioGrid.appendChild(card);
+                        });
+                    }
+                    contentArea.style.opacity = "1";
+                    return;
+                }
+
+                if (activeLanguage === "Kannada") {
+                    radioGrid.innerHTML = `
+                        <div class="col-span-full flex items-center justify-center py-20">
+                            <div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center max-w-sm border-white/5">
+                                <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mb-4 text-white/50">
+                                    <svg class="w-8 h-8" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 3.82-13 1.5 1.5 0 0 1 2.18 0 22.63 22.63 0 0 1 3.36 9.68c.12 1.22-.38 2.53-1.18 3.5a2.18 2.18 0 0 1-3.26.17l-1.92-2.35"/><path d="m10.94 7.17-1.41-1.41a2.18 2.18 0 0 0-3.08 0l-1.41 1.41a2.18 2.18 0 0 0 0 3.08l1.41 1.41"/></svg>
+                                </div>
+                                <h3 class="text-xl font-bold mb-1">Coming Soon 2026</h3>
+                                <p class="text-[13px] text-white/50">Kannada FM stations are launching soon.</p>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    const filter = searchInput.value.toLowerCase();
+                    const currentList = stations.filter(s => (activeLanguage === "All" || s.lang === activeLanguage) && (s.name.toLowerCase().includes(filter) || s.description.toLowerCase().includes(filter)));
+                    
+                    if (currentList.length === 0) {
+                        radioGrid.innerHTML = `<div class="col-span-full py-20 text-center text-white/40">No stations found.</div>`;
+                    } else {
+                        radioGrid.innerHTML = "";
+                        currentList.forEach(station => {
+                            const isActive = activeStation && activeStation.id === station.id;
+                            const isStationPlaying = isActive && isPlaying;
+                            
+                            const card = document.createElement("div");
+                            card.className = "album-card group cursor-pointer flex flex-col gap-2";
+                            card.onclick = () => toggleStation(station.id);
+                            
+                            card.innerHTML = `
+                                <div class="relative w-full aspect-square rounded-[10px] overflow-hidden bg-white/5 border border-white/10 shadow-lg">
+                                    <div class="absolute inset-0 flex items-center justify-center bg-black/20">
+                                        <img src="./logo.png" class="w-full h-full object-cover opacity-80" alt="Cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-black/40 play-overlay flex items-center justify-center backdrop-blur-[2px]">
+                                        <div class="w-12 h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white shadow-lg border border-white/20 hover:scale-110 hover:bg-white/30 transition-all">
+                                            ${isStationPlaying ? 
+                                                '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>' 
+                                                : 
+                                                '<svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'}
+                                        </div>
+                                    </div>
+                                    ${isActive ? '<div class="absolute top-2 right-2 w-2 h-2 rounded-full bg-neon-green shadow-[0_0_8px_#1ed760] animate-pulse"></div>' : ''}
+                                    <button onclick="event.stopPropagation(); toggleFavorite('${station.id}')" class="absolute bottom-2 right-2 w-7 h-7 rounded-full flex items-center justify-center bg-black/50 backdrop-blur-sm border border-white/10 transition-all hover:scale-110 opacity-0 group-hover:opacity-100 md:opacity-0 md:group-hover:opacity-100 sm:opacity-100">
+                                        <svg class="w-4 h-4 ${favorites.has(station.id) ? 'text-rose-400 fill-rose-400' : 'text-white/60'}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${favorites.has(station.id) ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                    </button>
+                                </div>
+                                <div class="px-0.5">
+                                    <h3 class="text-[13px] font-semibold text-white/90 truncate leading-tight">${station.name}</h3>
+                                    <p class="text-[11px] text-white/50 truncate mt-0.5">${station.description}</p>
+                                </div>
+                            `;
+                            radioGrid.appendChild(card);
+                        });
+                    }
+                }
+                contentArea.style.opacity = "1";
+            }, 200);
+        }
+
+        window.toggleStation = (id) => {
+            const station = stations.find(s => s.id === id);
+            if (activeStation && activeStation.id === id) {
+                togglePlay();
+            } else {
+                activeStation = station;
+                audioEl.src = station.url;
+                
+                // Update players
+                document.getElementById("playerTitle").textContent = station.name;
+                document.getElementById("topBarPlayingText").textContent = station.name;
+                document.getElementById("fsTitle").textContent = station.name;
+                document.getElementById("fsSubtitle").textContent = station.description;
+                
+                playerEl.classList.remove("translate-y-32");
+                isPlaying = false;
+                togglePlay();
+            }
+            renderContent();
+        };
+
+        window.togglePlay = () => {
+            if (!activeStation) return;
+            
+            if (isPlaying) {
+                audioEl.pause();
+                isPlaying = false;
+                
+                // Bottom player
+                document.getElementById("playIcon").classList.remove("hidden");
+                document.getElementById("pauseIcon").classList.add("hidden");
+                document.getElementById("equalizer").classList.add("hidden");
+                
+                // Top bar
+                document.getElementById("topBarPlaying").classList.add("hidden");
+                
+                // Fullscreen player
+                document.getElementById("fsPlayIcon").classList.remove("hidden");
+                document.getElementById("fsPauseIcon").classList.add("hidden");
+                document.getElementById("fsEq").classList.add("hidden");
+                
+            } else {
+                audioEl.play().catch(e => console.log(e));
+                isPlaying = true;
+                
+                // Bottom player
+                document.getElementById("playIcon").classList.add("hidden");
+                document.getElementById("pauseIcon").classList.remove("hidden");
+                document.getElementById("equalizer").classList.remove("hidden");
+                
+                // Top bar
+                document.getElementById("topBarPlaying").classList.remove("hidden");
+                document.getElementById("topBarPlaying").style.display = "flex";
+                
+                // Fullscreen player
+                document.getElementById("fsPlayIcon").classList.add("hidden");
+                document.getElementById("fsPauseIcon").classList.remove("hidden");
+                document.getElementById("fsEq").classList.remove("hidden");
+            }
+            renderContent();
+        }
+
+        // macOS Menu Dropdown controller logic
+        let activeMenu = null;
+        let menuBarActive = false;
+
+        window.toggleMenu = (menuId, event) => {
+            if (event) event.stopPropagation();
+            
+            const menu = document.getElementById(menuId);
+            const trigger = event ? event.currentTarget : null;
+            
+            const wasShow = menu.classList.contains('show');
+            closeAllMenus();
+            
+            if (!wasShow) {
+                menu.classList.add('show');
+                if (trigger) trigger.classList.add('active');
+                activeMenu = menuId;
+                menuBarActive = true;
+            } else {
+                activeMenu = null;
+                menuBarActive = false;
+            }
+        };
+
+        window.hoverMenu = (menuId) => {
+            if (menuBarActive && activeMenu !== menuId) {
+                closeAllMenus();
+                const menu = document.getElementById(menuId);
+                menu.classList.add('show');
+                activeMenu = menuId;
+                
+                // Set active trigger style
+                const triggers = document.querySelectorAll('.menu-trigger');
+                triggers.forEach(trig => {
+                    if (trig.getAttribute('onclick').includes(menuId)) {
+                        trig.classList.add('active');
+                    }
+                });
+            }
+        };
+
+        function closeAllMenus() {
+            document.querySelectorAll('.menu-dropdown').forEach(m => m.classList.remove('show'));
+            document.querySelectorAll('.menu-trigger').forEach(trig => trig.classList.remove('active'));
+        }
+
+        // Close menus when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.relative')) {
+                closeAllMenus();
+                activeMenu = null;
+                menuBarActive = false;
+            }
+        });
+
+        // Sidebar Toggler
+        window.toggleSidebar = (show) => {
+            const sidebar = document.getElementById('appSidebar');
+            const backdrop = document.getElementById('sidebarBackdrop');
+            if (show) {
+                sidebar.classList.remove('-translate-x-full');
+                sidebar.classList.add('translate-x-0');
+                backdrop.classList.remove('hidden');
+                setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+            } else {
+                sidebar.classList.remove('translate-x-0');
+                sidebar.classList.add('-translate-x-full');
+                backdrop.classList.add('opacity-0');
+                setTimeout(() => backdrop.classList.add('hidden'), 300);
+            }
+        };
+
+        // Volume Adjustment
+        window.adjustVolume = (change) => {
+            const slider = document.getElementById("volumeSlider");
+            let newVol = Math.max(0, Math.min(1, parseFloat(audioEl.volume) + change));
+            audioEl.volume = newVol;
+            slider.value = newVol;
+            showToast(`Volume: ${Math.round(newVol * 100)}%`);
+        };
+
+        // Mute / Unmute
+        let lastVolume = 1;
+        window.toggleMute = () => {
+            const slider = document.getElementById("volumeSlider");
+            if (audioEl.volume > 0) {
+                lastVolume = audioEl.volume;
+                audioEl.volume = 0;
+                slider.value = 0;
+                showToast("Muted");
+            } else {
+                audioEl.volume = lastVolume;
+                slider.value = lastVolume;
+                showToast(`Unmuted: ${Math.round(lastVolume * 100)}%`);
+            }
+        };
+
+        // Global Keyboard Shortcuts
+        window.addEventListener('keydown', (e) => {
+            if (document.activeElement.tagName === 'INPUT') return; // Don't trigger shortcuts when typing in search
+
+            // Space key for Play/Pause
+            if (e.code === 'Space') {
+                e.preventDefault();
+                togglePlay();
+            }
+
+            // Detect Cmd (Mac) or Ctrl (Windows)
+            const cmdOrCtrl = e.metaKey || e.ctrlKey;
+            
+            if (cmdOrCtrl) {
+                if (e.key.toLowerCase() === 'f') {
+                    e.preventDefault();
+                    searchInput.focus();
+                    showToast("Searching stations...");
+                }
+                if (e.key.toLowerCase() === 'n') {
+                    e.preventDefault();
+                    showToast('New Station triggered');
+                }
+                if (e.key.toLowerCase() === 'o') {
+                    e.preventDefault();
+                    showToast('Open Stream URL triggered');
+                }
+                if (e.key.toLowerCase() === 'd') {
+                    e.preventDefault();
+                    showToast('Added to Favorites');
+                }
+                if (e.key.toLowerCase() === 'q') {
+                    e.preventDefault();
+                    showToast('Quit application');
+                }
+                if (e.key === 'ArrowRight') {
+                    e.preventDefault();
+                    showToast('Next Station triggered');
+                }
+                if (e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    showToast('Previous Station triggered');
+                }
+            }
+
+            // Ctrl + Cmd + F / Ctrl + Alt + F for Fullscreen toggle
+            if (e.ctrlKey && e.altKey && e.key.toLowerCase() === 'f' || (e.ctrlKey && e.metaKey && e.key.toLowerCase() === 'f')) {
+                e.preventDefault();
+                openFullscreen();
+            }
+        });
+
+        document.getElementById("playPauseBtn").addEventListener("click", togglePlay);
+        document.getElementById("volumeSlider").addEventListener("input", (e) => { audioEl.volume = e.target.value; });
+        searchInput.addEventListener("input", renderContent);
+
+        renderSidebar();
+        renderContent();
+
+        // ========== macOS MODAL SYSTEM JS ==========
+
+        let recentlyPlayed = [];
+
+        function openModal(id) {
+            closeAllMenus();
+            const overlay = document.getElementById('modalOverlay');
+            const el = document.getElementById(id);
+            if (!el) { console.warn('Modal not found:', id); return; }
+
+            // Special: spotlight uses its own overlay
+            if (id === 'spotlightOverlay') {
+                el.classList.remove('opacity-0', 'pointer-events-none');
+                el.classList.add('opacity-100');
+                setTimeout(() => document.getElementById('spotlightInput').focus(), 80);
+                return;
+            }
+
+            // Special: recently played slides in from right
+            if (id === 'recentlyPlayedPanel') {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                overlay.classList.add('opacity-100');
+                renderRecentlyPlayed();
+                el.classList.remove('translate-x-full');
+                return;
+            }
+
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+            overlay.classList.add('opacity-100');
+            el.classList.add('open');
+        }
+        window.openModal = openModal;
+
+        function closeModal(id) {
+            const overlay = document.getElementById('modalOverlay');
+            const el = document.getElementById(id);
+            if (!el) return;
+
+            if (id === 'spotlightOverlay') {
+                el.classList.add('opacity-0', 'pointer-events-none');
+                el.classList.remove('opacity-100');
+                return;
+            }
+            if (id === 'recentlyPlayedPanel') {
+                el.classList.add('translate-x-full');
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                overlay.classList.remove('opacity-100');
+                return;
+            }
+
+            el.classList.remove('open');
+            // Only hide overlay if no other modal is open
+            const openModals = document.querySelectorAll('.macos-window.open');
+            if (openModals.length === 0) {
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                overlay.classList.remove('opacity-100');
+            }
+        }
+        window.closeModal = closeModal;
+
+        window.closeAllModals = () => {
+            document.querySelectorAll('.macos-window.open').forEach(m => m.classList.remove('open'));
+            document.getElementById('recentlyPlayedPanel').classList.add('translate-x-full');
+            document.getElementById('spotlightOverlay').classList.add('opacity-0', 'pointer-events-none');
+            document.getElementById('spotlightOverlay').classList.remove('opacity-100');
+            const overlay = document.getElementById('modalOverlay');
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            overlay.classList.remove('opacity-100');
+        };
+
+        // Prevent modal content clicks from closing
+        document.querySelectorAll('.macos-window, .macos-sheet').forEach(el => {
+            el.addEventListener('click', e => e.stopPropagation());
+        });
+
+        // ---- Settings Tabs ----
+        window.setSettingsTab = (tab) => {
+            document.querySelectorAll('.settings-panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.settings-tab').forEach(t => t.classList.remove('active'));
+            document.getElementById('settings-' + tab).classList.remove('hidden');
+            document.getElementById('tab-' + tab).classList.add('active');
+        };
+
+        // ---- New Station Save ----
+        window.saveNewStation = () => {
+            const name = document.getElementById('newStationName').value.trim();
+            const url = document.getElementById('newStationUrl').value.trim();
+            const lang = document.getElementById('newStationLang').value;
+            const desc = document.getElementById('newStationDesc').value.trim();
+            if (!name || !url) { showToast('Please fill in name and URL'); return; }
+            const newId = 'custom_' + Date.now();
+            stations.push({ id: newId, name, url, description: desc || lang + ' Radio', country: 'Custom', lang });
+            closeModal('newStationModal');
+            setActiveLanguage(lang);
+            showToast('✅ Station "' + name + '" added!');
+            document.getElementById('newStationName').value = '';
+            document.getElementById('newStationUrl').value = '';
+            document.getElementById('newStationDesc').value = '';
+        };
+
+        // ---- Connect Stream ----
+        window.connectStream = () => {
+            const url = document.getElementById('openStreamUrl').value.trim();
+            if (!url) { showToast('Please enter a stream URL'); return; }
+            const connecting = document.getElementById('streamConnecting');
+            connecting.classList.remove('hidden');
+            connecting.style.display = 'flex';
+            setTimeout(() => {
+                connecting.classList.add('hidden');
+                connecting.style.display = 'none';
+                const tempStation = { id: 'temp_' + Date.now(), name: 'Custom Stream', url, description: 'Direct Stream', country: 'Custom', lang: 'All' };
+                activeStation = tempStation;
+                audioEl.src = url;
+                document.getElementById('playerTitle').textContent = 'Custom Stream';
+                document.getElementById('fsTitle').textContent = 'Custom Stream';
+                document.getElementById('topBarPlayingText').textContent = 'Custom Stream';
+                playerEl.classList.remove('translate-y-32');
+                isPlaying = false;
+                togglePlay();
+                closeModal('streamUrlModal');
+                document.getElementById('openStreamUrl').value = '';
+                showToast('🔴 Connected to stream!');
+            }, 1800);
+        };
+
+        // ---- Recently Played Tracking ----
+        function trackRecentlyPlayed(station) {
+            recentlyPlayed = recentlyPlayed.filter(r => r.id !== station.id);
+            recentlyPlayed.unshift({ ...station, playedAt: new Date() });
+            if (recentlyPlayed.length > 20) recentlyPlayed.pop();
+        }
+
+        function renderRecentlyPlayed() {
+            const list = document.getElementById('recentlyPlayedList');
+            if (recentlyPlayed.length === 0) {
+                list.innerHTML = '<div class="text-center text-white/30 text-[12px] py-10">No stations played yet.<br>Start streaming to see history.</div>';
+                return;
+            }
+            list.innerHTML = recentlyPlayed.map(r => {
+                const timeStr = r.playedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+                const isAct = activeStation && activeStation.id === r.id;
+                return `<div class="flex items-center gap-2.5 p-2 rounded-lg hover:bg-white/5 cursor-pointer group transition-colors ${isAct ? 'bg-sky-400/10 border border-sky-400/20' : ''}" onclick="toggleStation('${r.id}')">
+                    <div class="w-9 h-9 rounded-md overflow-hidden shrink-0 bg-white/10">
+                        <img src="./logo.png" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <p class="text-[12px] font-medium text-white/90 truncate">${r.name}</p>
+                        <p class="text-[10px] text-white/40">${r.lang} · ${timeStr}</p>
+                    </div>
+                    ${isAct && isPlaying ? '<div class="flex items-end gap-[1.5px] h-3 w-3 mr-1"><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div></div>' : ''}
+                </div>`;
+            }).join('');
+        }
+
+        // Patch toggleStation to track history
+        const _origToggleStation = window.toggleStation;
+        window.toggleStation = (id) => {
+            const station = stations.find(s => s.id === id);
+            if (station) trackRecentlyPlayed(station);
+            _origToggleStation(id);
+        };
+
+        // ---- Spotlight Search ----
+        window.openSpotlight = () => openModal('spotlightOverlay');
+        window.closeSpotlight = () => closeModal('spotlightOverlay');
+
+        window.runSpotlight = (query) => {
+            const results = document.getElementById('spotlightResults');
+            if (!query.trim()) { results.innerHTML = ''; return; }
+            const matches = stations.filter(s =>
+                s.name.toLowerCase().includes(query.toLowerCase()) ||
+                s.lang.toLowerCase().includes(query.toLowerCase()) ||
+                s.description.toLowerCase().includes(query.toLowerCase())
+            ).slice(0, 12);
+
+            if (matches.length === 0) {
+                results.innerHTML = '<div class="p-4 text-center text-white/30 text-[12px]">No stations found for "' + query + '"</div>';
+                return;
+            }
+
+            results.innerHTML = matches.map(s => {
+                const isAct = activeStation && activeStation.id === s.id;
+                return `<div class="spotlight-result-item flex items-center gap-3 px-4 py-2.5 cursor-pointer hover:bg-sky-400/10 transition-colors border-b border-white/5 last:border-0" onclick="spotlightPlay('${s.id}')">
+                    <div class="w-8 h-8 rounded-lg overflow-hidden bg-white/10 shrink-0">
+                        <img src="./logo.png" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <p class="text-[13px] font-medium text-white truncate">${s.name}</p>
+                        <p class="text-[11px] text-white/40">${s.lang} · ${s.country}</p>
+                    </div>
+                    ${isAct && isPlaying ? '<div class="flex items-end gap-[1.5px] h-3 w-3 shrink-0"><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div></div>' : '<svg class="w-4 h-4 text-white/20 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>'}
+                </div>`;
+            }).join('');
+        };
+
+        window.spotlightPlay = (id) => {
+            closeSpotlight();
+            document.getElementById('spotlightInput').value = '';
+            document.getElementById('spotlightResults').innerHTML = '';
+            setTimeout(() => toggleStation(id), 100);
+        };
+
+        // Spotlight close on overlay click
+        document.getElementById('spotlightOverlay').addEventListener('click', closeSpotlight);
+
+        // ---- Find Station ----
+        window.runFindStation = () => {
+            const query = document.getElementById('findStationQuery').value.toLowerCase();
+            const lang = document.getElementById('findLang').value;
+            const country = document.getElementById('findCountry').value;
+            const results = document.getElementById('findResults');
+
+            const matches = stations.filter(s =>
+                (!query || s.name.toLowerCase().includes(query) || s.description.toLowerCase().includes(query)) &&
+                (!lang || s.lang === lang) &&
+                (!country || s.country === country)
+            );
+
+            if (matches.length === 0) {
+                results.innerHTML = '<div class="text-center text-white/30 text-[12px] py-6">No stations match these filters.</div>';
+                return;
+            }
+
+            results.innerHTML = matches.map(s => {
+                const isAct = activeStation && activeStation.id === s.id;
+                return `<div class="flex items-center gap-2.5 p-2 rounded-lg hover:bg-white/5 cursor-pointer transition-colors ${isAct ? 'bg-sky-400/10 border border-sky-400/20' : ''}" onclick="toggleStation('${s.id}')">
+                    <div class="w-8 h-8 rounded-md overflow-hidden shrink-0 bg-white/10">
+                        <img src="./logo.png" class="w-full h-full object-cover opacity-70">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <p class="text-[12px] font-medium text-white/90 truncate">${s.name}</p>
+                        <p class="text-[10px] text-white/40">${s.lang} · ${s.country}</p>
+                    </div>
+                    ${isAct && isPlaying ? '<div class="flex items-end gap-[1.5px] h-3 w-3 shrink-0"><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div></div>' : ''}
+                </div>`;
+            }).join('');
+        };
+        // Initial find results
+        window.openFindStation = () => { openModal('findStationModal'); setTimeout(runFindStation, 50); };
+
+        // ---- Playlist Import ----
+        window.handlePlaylistDrop = (e) => {
+            e.preventDefault();
+            const file = e.dataTransfer.files[0];
+            if (file) handlePlaylistFile({ files: [file] });
+            document.getElementById('dropZone').classList.remove('border-sky-400', 'bg-sky-400/10');
+        };
+        window.handlePlaylistFile = (input) => {
+            const file = input.files[0];
+            if (!file) return;
+            showToast('📂 Playlist "' + file.name + '" imported!');
+            closeModal('importPlaylistModal');
+        };
+
+        // ---- Export Playlist ----
+        window.exportPlaylist = () => {
+            const data = stations.map(s => `#EXTINF:-1,${s.name}\n${s.url}`).join('\n');
+            const blob = new Blob(['#EXTM3U\n' + data], { type: 'audio/x-mpegurl' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'loga-fm-playlist.m3u';
+            a.click();
+            showToast('📥 Playlist exported!');
+        };
+
+        // ---- Keyboard shortcut: Cmd+F => Spotlight ----
+        // (Override existing handler to open spotlight instead)
+        window.addEventListener('keydown', (e) => {
+            if (document.activeElement && document.activeElement.tagName === 'INPUT' && document.activeElement.id !== 'spotlightInput') return;
+            const cmdOrCtrl = e.metaKey || e.ctrlKey;
+            if (cmdOrCtrl && e.key.toLowerCase() === 'f') {
+                e.preventDefault();
+                openSpotlight();
+            }
+            if (e.key === 'Escape') {
+                closeAllModals();
+                closeAllMenus();
+            }
+        }, true);
+
+        // Updates Modal Animation Observer
+        const updatesObserver = new MutationObserver((mutations) => {
+            mutations.forEach((mutation) => {
+                if (mutation.target.id === 'updatesModal' && mutation.target.classList.contains('open')) {
+                    document.getElementById('updateLoader').classList.remove('hidden');
+                    document.getElementById('updateCheckingText').classList.remove('hidden');
+                    document.getElementById('updateStatus').classList.add('hidden');
+                    document.getElementById('updateCloseBtn').classList.add('hidden');
+                    
+                    setTimeout(() => {
+                        document.getElementById('updateLoader').classList.add('hidden');
+                        document.getElementById('updateCheckingText').classList.add('hidden');
+                        document.getElementById('updateStatus').classList.remove('hidden');
+                        document.getElementById('updateCloseBtn').classList.remove('hidden');
+                    }, 2500);
+                }
+            });
+        });
+        document.addEventListener("DOMContentLoaded", () => {
+            const updatesModal = document.getElementById('updatesModal');
+            if(updatesModal) updatesObserver.observe(updatesModal, { attributes: true, attributeFilter: ['class'] });
+        });
+
+        // ---- Contact Support Form ----
+        let selectedScreenshotFile = null;
+
+        // Compress image using canvas, return base64 JPEG string
+        function compressImage(file, maxPx = 900, quality = 0.6) {
+            return new Promise((resolve) => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const img = new Image();
+                    img.onload = () => {
+                        const canvas = document.createElement('canvas');
+                        let w = img.width, h = img.height;
+                        if (w > maxPx || h > maxPx) {
+                            if (w > h) { h = Math.round(h * maxPx / w); w = maxPx; }
+                            else { w = Math.round(w * maxPx / h); h = maxPx; }
+                        }
+                        canvas.width = w; canvas.height = h;
+                        canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+                        resolve(canvas.toDataURL('image/jpeg', quality));
+                    };
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        window.handleScreenshotSelect = (input) => {
+            if (!input.files || !input.files[0]) return;
+            applyScreenshotFile(input.files[0]);
+        };
+
+        function applyScreenshotFile(file) {
+            if (!file.type.startsWith('image/')) { showToast('⚠️ Please select an image file.'); return; }
+            if (file.size > 5 * 1024 * 1024) { showToast('⚠️ Image too large. Max 5MB.'); return; }
+            selectedScreenshotFile = file;
+            const sizeMB = (file.size / (1024 * 1024)).toFixed(1);
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                document.getElementById('screenshotPreview').src = e.target.result;
+                document.getElementById('screenshotPreview').classList.remove('hidden');
+                document.getElementById('screenshotContent').style.opacity = '0.15';
+            };
+            reader.readAsDataURL(file);
+            document.getElementById('screenshotLabel').innerHTML = `<span class="text-sky-300 font-medium">${file.name}</span><br><span class="text-[10px] text-white/30">${sizeMB} MB · Click to change</span>`;
+            document.getElementById('screenshotIcon').classList.add('text-sky-400');
+            document.getElementById('screenshotRemoveBtn').classList.remove('hidden');
+            document.getElementById('screenshotRemoveBtn').classList.add('flex');
+        }
+
+        window.removeScreenshot = () => {
+            selectedScreenshotFile = null;
+            document.getElementById('supportScreenshot').value = '';
+            document.getElementById('screenshotPreview').classList.add('hidden');
+            document.getElementById('screenshotPreview').src = '';
+            document.getElementById('screenshotContent').style.opacity = '1';
+            document.getElementById('screenshotLabel').innerHTML = 'Click or drag to attach screenshot<br><span class="text-[10px] text-white/25">PNG, JPG, WEBP · Max 5MB</span>';
+            document.getElementById('screenshotIcon').classList.remove('text-sky-400');
+            document.getElementById('screenshotRemoveBtn').classList.add('hidden');
+            document.getElementById('screenshotRemoveBtn').classList.remove('flex');
+            document.getElementById('screenshotUrlField').value = '';
+        };
+
+        // ---- Screenshot tab switcher ----
+        let screenshotMode = 'upload'; // 'upload' | 'url'
+
+        window.switchScreenshotTab = (mode) => {
+            screenshotMode = mode;
+            const isUpload = mode === 'upload';
+            document.getElementById('screenshotTabUpload').classList.toggle('hidden', !isUpload);
+            document.getElementById('screenshotTabUrl').classList.toggle('hidden', isUpload);
+            // Tab styling
+            document.getElementById('tabUpload').className = `px-2.5 py-1 rounded-[6px] transition-all ${isUpload ? 'bg-sky-500 text-white' : 'text-white/50 hover:text-white/80'}`;
+            document.getElementById('tabUrl').className = `px-2.5 py-1 rounded-[6px] transition-all ${!isUpload ? 'bg-sky-500 text-white' : 'text-white/50 hover:text-white/80'}`;
+        };
+
+        window.previewUrlScreenshot = (url) => {
+            const previewBox = document.getElementById('urlPreviewBox');
+            const previewImg = document.getElementById('urlPreviewImg');
+            if (url && url.startsWith('http')) {
+                previewImg.src = url;
+                previewImg.onerror = () => previewBox.classList.add('hidden');
+                previewImg.onload = () => previewBox.classList.remove('hidden');
+            } else {
+                previewBox.classList.add('hidden');
+            }
+        };
+        const dropZone = document.getElementById('screenshotDropZone');
+        if (dropZone) {
+            ['dragenter','dragover'].forEach(ev => dropZone.addEventListener(ev, (e) => {
+                e.preventDefault(); dropZone.classList.add('border-sky-400/70', 'bg-sky-400/10');
+            }));
+            ['dragleave','drop'].forEach(ev => dropZone.addEventListener(ev, (e) => {
+                e.preventDefault(); dropZone.classList.remove('border-sky-400/70', 'bg-sky-400/10');
+            }));
+            dropZone.addEventListener('drop', (e) => {
+                const file = e.dataTransfer?.files?.[0];
+                if (file) applyScreenshotFile(file);
+            });
+        }
+
+        window.submitContactForm = async () => {
+            const form = document.getElementById('contactSupportForm');
+            const btn = form.closest('.macos-window').querySelector('button[onclick="submitContactForm()"]');
+            
+            const name = form.querySelector('[name="name"]').value.trim();
+            const email = form.querySelector('[name="email"]').value.trim();
+            const subject = form.querySelector('[name="subject"]').value.trim();
+            const message = form.querySelector('[name="message"]').value.trim();
+            
+            if (!name || !email || !subject || !message) {
+                showToast('⚠️ Please fill in all required fields.');
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showToast('⚠️ Please enter a valid email address.');
+                return;
+            }
+
+            btn.innerHTML = `<svg class="w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg> Sending...`;
+            btn.disabled = true;
+
+            try {
+                const formData = new FormData(form);
+
+                // Handle screenshot based on active tab mode
+                if (screenshotMode === 'url') {
+                    const urlVal = (document.getElementById('screenshotUrlInput')?.value || '').trim();
+                    if (urlVal) formData.set('screenshot_url', urlVal);
+                } else if (selectedScreenshotFile) {
+                    btn.innerHTML = `<svg class="w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg> Processing image...`;
+                    try {
+                        const base64 = await compressImage(selectedScreenshotFile);
+                        formData.set('screenshot_url', base64);
+                    } catch (e) {
+                        console.warn('Image compress failed:', e);
+                    }
+                    btn.innerHTML = `<svg class="w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg> Sending...`;
+                }
+
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    closeModal('contactSupportModal');
+                    showToast("✅ Message sent! We'll respond within 24–48 hours.");
+                    form.reset();
+                    removeScreenshot();
+                } else {
+                    const errData = await response.json().catch(() => ({}));
+                    console.error('Formspree error:', errData);
+                    showToast('❌ Failed to send. Please try again.');
+                }
+            } catch (e) {
+                console.error('Submit error:', e);
+                showToast('❌ Network error. Check your connection.');
+            } finally {
+                btn.innerHTML = `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send Message`;
+                btn.disabled = false;
+            }
+        };
+
+    </script>
+</body>
+</html>
